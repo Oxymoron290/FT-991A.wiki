@@ -1,0 +1,122 @@
+# Review: FT-991A, PY2RAF
+
+This a living and updated version of my original FT-991A review that [I wrote in eHam](https://www.eham.net/reviews/view-product?id=12025) stating my impressions of the equipment.
+
+Last reviewed: May 04, 2020
+
+## CONTEXT
+
+I was QRT from 2004-2018.
+
+After this 14 years hiatus, daughter grown up, with more time in my hands and greased relationship with HOA, I decided it was time to make a comeback.
+
+So, in Oct 2018 I made a comeback to the radio with full power, brought the FT-840 to the rural QTH and enjoyed (a lot) the HF comeback. However, the FT-840 is… Tiring: while the sturdy and constant FT-840 delivered well what it promised, the operation is definitely not comfortable: CAT and external interfacing with an PC is a hassle, no DSP, no filters; it is tiring a day-long operation with the 840.
+
+This time, I wanted a good and comfortable station, without consuming much space and working on all bands: HF/VHF/UHF.
+
+My first contenders were the FT-857D and IC-7100.
+
+After consulting my company's internal ham radio list, I was really leaning toward the IC-7100. However, after pondering that with $300 more I could buy a FT-991A, and being very well aware of the horror stories of blown finals in FT-991 (and a LOT of eHam reading), I stuck to FT-991A.
+
+The IC-7300 was not considered because it lacks VHF/UHF coverage. And I was sorta bummed for Icom using RD70HHF (in 7100 and 7300) finals instead of RD100HHF like the 991A does.
+
+And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
+
+## WHAT I LOVE
+
+* ZOMG, the USB port. Both CAT and Virtual Sound Card in the same port is just GREAT: It is a breeze for digital modes, or if you want to save bucks and have your computer to equalize your audio instead of buying 3rd party gear to do your sound effects.
+
+* It is **great** to shrug at those operators that have that awful habit to tune over the active QRG - Just push the “DNF” button and poof - the annoying tuning is gone, for good.
+
+* The CAT command set: It got virtually all the functions of the radio covered by CAT commands. Gives plenty of headraoom to hack and interface with the radio!
+
+* The RX: When comparing with my FT-840, the 991A was able to get some signals that were slightly faint on 840 with more clarity (even without using DSPs or amplifiers).
+
+* VERY EASY to tap the IF stage (all it takes is pulling a U.FL connector)
+
+* Backlit buttons - A breeze to operate in dark rooms / night operation.
+
+* **Two** independent CAT ports - One in the USB port, other in the DB-9 RS-232 port, completely independent so you can avoid the Virtual Serial Splitter Port.There’s an third port (the “Standard” COM USB port) that is also independent and is exclusive for PTT control using DTR/RTS signal. [More information here](https://forums.qrz.com/index.php?threads/whats-the-use-for-the-usbs-standard-com-port-in-yaesu-radios.695604/).
+
+## WHAT I LIKE
+
+* The first time I operated the 991A in HF, it was *refreshing*. The DSP shovels off a good lot of the background QRM, ensuring a very comfortable operation. Some may complaint of waterish/bubblish noise - Those will happen with a low signal-to-noise ratio: Well, _no hay milagro:_ It’s a DSP, not a signal maker. Scored a big one, it is of help and make your reception way less tiring with medium-to-low signals.
+
+* I use the notch filter a lot, when working in FT-8 and remove that neighboring QRO station - Works GREAT. Just wish they could have provided a second notch too.
+
+* Very capable DSP: It is the same shipped in the flagship FT-DX101D/MP. Great DNR, Notch filter is awesome, great rejection from nearby stations, NB works fine cleaning my electric fence clicks, autonotch clears almost immediately those pesky tuning stations or birdies. See [this video](https://www.youtube.com/watch?v=lmW0YaEmxj0) that I recorded exploring the 991A DSP functionalities. Fun fact: the 991A DSP [fares even better than the flagship Icom IC-7610](https://youtu.be/_knXvgNWmic?t=1307).
+
+* No provisions for FM broadcast - This in my opinion is a great design choice, because the bandpass filters just shapes out the FM BC range, resulting in a quieter operation in VHF band.
+
+* The Scope - While first I sort of frowned at the spectrum analyzer, this is actually very useful: Works real good and have a maximum 1 MHz BW, 500 kHz to each side from the center frequency. Good to find action when you are not in the mood to turn on the computer and panadapter.
+
+* The overall radio project - I have reviewed the schematics when working my Panadapter project and so far I have not found any component that is out of production - This is a recent and well thought PCB & component selection project.
+
+* The Antenna Tuner: Works fine, works good!
+
+* The SWR meter: Also works for 2M and 70 cm! GOOD to know and keep your radio in a safe operative envelope.
+
+* The reports: Ham radio operators have this ONLY vanity, actually what makes us spend the gross of our QSJ: They want to be well heard and hear back complimentary reports. I have got a lot ;-)
+
+* Yaesu Support: I was answered on every question that I sent them. /me tips his hat at Rodger.
+
+## WHAT I MISS
+
+* Dual watch. My tiny VX-8 can do it, puzzled how hard it could be to implement in a large and more powerful radio.
+
+* Configurable Needle display - Hey cmon, it would not be that hard to implement. The bargraph is great, but the being able to select the software-needle meter would be heck of a classy touch. I know you can do it Yaesu, because FTDX-1200 does implement it - and it’s the same processor (and source code).
+
+* A TX timer - It would be a useful feature, especially when using repeaters - So you could monitor for how long have you been on the air and avoid the long TXs and sudden find out that the repeater went TOT and you lost half of your QSO :-P. In the end, [I built mine](https://github.com/rfrht/Yaesu-OLED-TX-Timer).
+
+* No FM equalizer - The Equalizer works only for SSB and AM
+
+* No VHF/UHF attenuator
+
+* A general temperature monitor - Shame on you again, Yaesu - I do see a THRM pin traveling to the CPU.
+
+* Configurable Touch Buttons - While you can configure the bottom-low row of buttons, well, these are 4 buttons: It would not cost a limb to make a menu screen with the 6 configurable buttons.
+
+* APO - Auto Power Off after some time idle
+
+* Password-protect - My VX-8 also has it.
+
+* 220 MHz - Though RD70HUF2 is not suited for 220 MHz, they could provide lower power output (like other radios does) for this band.
+
+## WHAT THEY COULD HAVE DONE BETTER
+
+* The display. The bezel surrounding the display is The. Exact. Size. of the display - if you look top-down angle, you can’t read what is on the top lines - The time, the channel name, the memory number/VFO mode, etc. It should have some bleed so actually the screen is comfortably seen on all angles. Please give some space to the screen on next products.
+
+* The power cable - My FT-840 power cable is bonded together as parallel cable. This goddamn 991A power cable is not bonded and it entangles very easily. Cmon Yaesu, you have been CHEAP here. Not nice. Tackled it by adding isolation tape after some spacing and keeps the cables together.
+
+* The touch panel - This is a membrane touch, not the real deal like your cellphone
+
+* The rear antenna connectors - It seems that Yaesu sources the connectors in some other manufacturer, it is definitely not a AMP connector. Mine had quality issues as it was poorly machined and I could not attach my antenna. Had to go to maintenance right away after I got the radio.
+
+## WHAT I LOATHE
+
+* WHAT THE F THAT VFO B. It is a weird implementation and while in the schematics there's VFO B RX LED, you never enter RX VFO B. It is a weird and very poorly implemented solution; Yaesu could have emulated a VFO B by software and this is just. plain. ugly. badly. thought. and. badly. Implemented.  
+    You could have done it better, developer.
+
+* Memories:
+
+    * 100 memories - WTH?!! My VX-8 is capable of 999 memories!
+
+    * No TX power config on memory entry: I would like to be able to configure the TX power on individual memory entries (hint: VX-8 does it)
+
+## CLOSING REMARKS
+
+Over the course of my fiddling with FT-991A I also found a few firmware bugs - I have documented them in [QRZ Forum](https://forums.qrz.com/index.php?threads/the-ft-991-a-firmware-issue-thread.667550/), hoping Yaesu fixes them in a further release.
+
+Don’t expect an rich, full, round, heavy, <insert adjective here> sound from its speaker - this is a compact radio - don’t forget about it. If you are not operating on-the-go or outdoors, do yourself a favor and attach an external speaker (I love Yamaha NS-AP2600, a few bucks in eBay) to your equipment - Then expect it to sound even better than your $TUBE or $LARGE transceiver.
+
+The fan kicks in on-demand and responds to the equipment’s temperature. It is completely stopped (and silent) if cold enough and ramps up in speed according to the temperature near the finals. I do find the fan a bit noisy to my taste - And I replaced it with a quieter one. Also documented in [QRZ Forum](https://forums.qrz.com/index.php?threads/rfc-ft-991a-fan-mod.665198/).
+
+There are a few items that could surely have been done better or well thought.
+
+The User Interface (read: Usability) is not the best one. Takes some time to master it. After you get it sorted out in your head, you will be able to have a enjoyable radio experience - But, again, will take _time and tinkering_. **Read the manual**. Explore. Be adventurous. If you FUBAR’ed, do a master reset. And no, it is not your FT-101E or TS-440.
+
+If you are a button and knobs person, **steer clear from this equipment** - Otherwise it will result in one of those disgruntled rants and reviews - and selling the radio at a loss. Be smart. Make good and well-informed decisions.
+
+I'm ranking it 5/5. Very satisfied with the equipment after a full year of operation.
+
+73 de PY2RAF.
