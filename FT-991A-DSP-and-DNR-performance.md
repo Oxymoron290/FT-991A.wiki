@@ -20,3 +20,13 @@ With these two simple steps you will ensure a way more comfortable DNR operation
 ## Video
 In the below video, there's a demonstration of my FT-991A filters. After 7:55 minutes, I turn on a LED lamp that jumps my noise floor from S0-S1 to S6-S7. Notice in the waterfall that it washes away a lot of signals - But it is still of some help though.
 [![FT-991A DSP Demonstration](https://img.youtube.com/vi/lmW0YaEmxj0/0.jpg)](https://www.youtube.com/watch?v=lmW0YaEmxj0)
+
+## Yaesu Transceivers and DSP Matrix
+
+| DSP | MFLOPS | Shipped in |
+| --- | --- | --- |
+| [TMS320C6711B](https://www.ti.com/product/TMS320C6711D) | 1200 |  FTDX-9000 |
+| [TMS320C6713B](https://www.ti.com/product/TMS320C6713B) | 1350 | FT-950, FT-2000 |
+| [ADSP-BF531SBST](https://www.analog.com/en/products/adsp-bf531.html) | N/D | FT-450, FT-450D, FT-450AT |
+| [TMS320C6727B](https://www.ti.com/product/TMS320C6727B) | 2100 | FTDX-1200, FTDX-3000, FTDX-5000 |
+| [TMS320C6746](https://www.ti.com/product/TMS320C6746) | 2250 | FT-891, FT-991, FT-991A, FTDX-101D, FTDX-101MP |
