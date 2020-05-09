@@ -64,7 +64,7 @@ Close the equipment and that's it.
 
 - But what about the screw? It has a copper pad that makes contact with the screw!
 
-Well - technically, the board is grounded to the chassis: However, it uses two different contacts: The board makes contact with the screw, and the screw with the chassis. Keep reading.
+Well - technically yes. The board is grounded to the chassis: However, it uses two different contacts: The board makes contact with the screw, and the screw with the chassis. And this is good enough for DC power. But remember, we are talking about Radio Frequency grounding. Keep reading.
 
 Now another think exercise: The RF signal that comes from the down side of the board and needs to go to the ground: It comes from the lead, goes to the track - and the track does not make any direct contact to the chassis - so it have to surface to the other side of the board through a (small) via, get to the other side, enter the track, flow to the screw - which finally gets contact with the chassis.
 
