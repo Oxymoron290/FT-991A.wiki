@@ -6,7 +6,7 @@ This happens because the FT-991/A (and potentially the non-A models) has a groun
 
 I have seen [floating over the internet](https://www.facebook.com/groups/495677860608296?view=permalink&id=1603773019798769&refid=18&_ft_=qid.6824873400990788261%3Amf_story_key.1603773019798769%3Agroup_id.495677860608296%3Atop_level_post_id.1603773019798769%3Atl_objid.1603773019798769%3Acontent_owner_id_new.785333742%3Asrc.22%3Aphoto_attachments_list.[10157661256203743%2C10157661256683743%2C10157661256813743%2C10157661260323743%2C10157661262113743]%3Astory_location.6%3Astory_attachment_style.album%3Afilter.GroupStoriesByActivityEntQuery&__tn__=*W-R) a few articles mentioning this issue - this is because the solder contact points at the bottom of the tuner unit are bathed with varnish/lacquer/solder mask.
 
-Initially I was skeptical of it - this looked like something too stupid - until I the day I needed to do a test in 7.290, a tad higher in 40m band and with higher VSWR and used the radio tuner. As soon I hit the PTT the `HI SWR` started flashing - and I went to investigate.
+Initially I was skeptical of it - this looked like something too stupid and hey, mine is a 2018 FT-991A! - until I the day I needed to do a test in 7.290, a tad higher in 40m band and with higher VSWR and used the radio tuner. As soon I hit the PTT the `HI SWR` started flashing - and I went to investigate.
 
 To my dismay, it was indeed the case - at the bottom side of the board, the "soldered" contacts that are supposed to provide a better contact with the chassis, are all covered by solder mask!
 
