@@ -1,0 +1,61 @@
+# Grounding issues in Tuner Unit causes high SWR warning after tuning
+
+After using your Internal Tuner to tune in 7 MHz and lower bands, the radio may tune it - but when you use, you are presented the `HI-SWR` warning - with VSWR tending to infinite.
+
+This happens because the FT-991/A (and potentially the non-A models) has a grounding issue in the Tuner Unit.
+
+I have seen [floating over the internet](https://www.facebook.com/groups/495677860608296?view=permalink&id=1603773019798769&refid=18&_ft_=qid.6824873400990788261%3Amf_story_key.1603773019798769%3Agroup_id.495677860608296%3Atop_level_post_id.1603773019798769%3Atl_objid.1603773019798769%3Acontent_owner_id_new.785333742%3Asrc.22%3Aphoto_attachments_list.[10157661256203743%2C10157661256683743%2C10157661256813743%2C10157661260323743%2C10157661262113743]%3Astory_location.6%3Astory_attachment_style.album%3Afilter.GroupStoriesByActivityEntQuery&__tn__=*W-R) a few articles mentioning this issue - this is because the solder contact points at the bottom of the tuner unit are bathed with varnish/lacquer/solder mask.
+
+Initially I was skeptical of it - this looked like something too stupid - until I the day I needed to do a test in 7.290, a tad higher in 40m band and with higher VSWR and used the radio tuner. As soon I hit the PTT the `HI SWR` started flashing - and I went to investigate.
+
+To my dismay, it was indeed the case - at the bottom side of the board, the "soldered" contacts that are supposed to provide a better contact with the chassis, are all covered by solder mask!
+
+![ft-991a-tuner-unit-bad-grounding-1](https://user-images.githubusercontent.com/3044503/81485533-1c548300-9224-11ea-9e50-88a2408256ec.jpg)
+
+*Continuity test 1 - No continuity*
+
+![ft-991a-tuner-unit-bad-grounding-2](https://user-images.githubusercontent.com/3044503/81485532-1b235600-9224-11ea-9d84-643e2d2206df.jpg)
+
+*Continuity test 2 - Trying other contacts. No continuity too.*
+
+# Fixing it
+
+Removing the Tuner Unit is pretty straightforward.
+
+1. Remove the side strap
+2. Remove the bottom cover
+3. Carefully remove the control cable (yellow arrow). Remember the lid holding it (violet star)
+4. Carefully remove the two coax cables (blue arrows)
+5. Remove the screws that attaches the tuner unit (red arrows)
+6. **Extra Carefully** remove the tuner unit by tilting it - there are thermal pads that sticks. Exercise care.
+7. Remember the position of the three thermal pads - they are exactly under the three relay banks.
+
+![ft-991a-tuner-unit-3](https://user-images.githubusercontent.com/3044503/81485912-6854f700-9227-11ea-821f-ebfa7e64a5a6.jpg)
+
+*Tuner unit removal. Image credits: Waruna Illukpitiya, 4S6WLX*
+
+After removing, check the flip side:
+
+![ft-991a-tuner-unit](https://user-images.githubusercontent.com/3044503/81485534-1ced1980-9224-11ea-944c-8556358a9161.jpg)
+
+*FT-991A Tuner Unit - Bottom side. Arrow points the ground connections to the chassis*
+
+Do the continuity tests on *all four* ground connections. If yours has no solder mask in any of them, reassemble your equipment. Otherwise... Keep reading.
+
+Solder mask is *hard* to remove - you won't be able to remove it using isopropyl alcohol - So I went to remove it using a sharp and delicate knife, and gently removing the lacquer from the contacts, on all four contact points.
+
+![ft-991a-tuner-unit-fixed-grounding-1](https://user-images.githubusercontent.com/3044503/81485536-1d85b000-9224-11ea-9d41-f231711b896d.jpg)
+
+*Continuity test - test 1*
+
+![ft-991a-tuner-unit-fixed-grounding-2](https://user-images.githubusercontent.com/3044503/81485537-1d85b000-9224-11ea-8df5-25e58a1ff8fb.jpg)
+
+*Continuity test - test 2*
+
+After you got **good connectivity** on your contacts, clean the area with alcohol, remove any residue and reposition the thermal pads *under the relay bank*.
+
+Take the opportunity to clear with alcohol the contact point in the chassis where you will screw the Tuner Unit.
+
+Reassemble the tuner unit, don't forget to reconnect the Control Cable, the Lid and the two coaxial cables. Ensure to give a good (not excessive) torque on the screws.
+
+Close the equipment and that's it. 
