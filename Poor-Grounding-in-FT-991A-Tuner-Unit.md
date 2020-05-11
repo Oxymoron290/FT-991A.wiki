@@ -30,7 +30,7 @@ Removing the Tuner Unit is pretty straightforward.
 
 *Tuner Unit screws*
 
-4. Carefully remove the control cable (yellow arrow). Remember the lid holding it (violet star)
+4. Carefully remove the control cable (orange arrow). Remember the lid holding it (violet star, upper left side)
 5. Carefully remove the two coax cables (blue arrows)
 6. Remove the screws that attaches the tuner unit (red arrows)
 
