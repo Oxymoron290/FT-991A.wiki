@@ -1,6 +1,6 @@
 # Grounding issues in Tuner Unit causes high SWR warning after tuning
 
-After using your Internal Tuner to tune in 7 MHz and lower bands, the radio may tune it - but when you use, you are presented the `HI-SWR` warning - with VSWR tending to infinite.
+After using your Internal Tuner to tune in 7 MHz and lower bands (also happening in 20 and 15m to as per [report](https://groups.io/g/FT-991A/topic/tuner_unit_grounding_issues/74105294?p=,,,20,0,0,0::recentpostdate%2Fsticky,,,20,2,0,74105294)), the radio may tune it - but when you transmit, you are presented the `HI-SWR` warning - with VSWR tending to infinite.
 
 This happens because the FT-991/A (and potentially the non-A models) has a grounding issue in the Tuner Unit.
 
@@ -24,11 +24,12 @@ Removing the Tuner Unit is pretty straightforward.
 
 1. Remove the side strap
 2. Remove the bottom cover
-3. Carefully remove the control cable (yellow arrow). Remember the lid holding it (violet star)
-4. Carefully remove the two coax cables (blue arrows)
-5. Remove the screws that attaches the tuner unit (red arrows)
-6. **Extra Carefully** remove the tuner unit by tilting it - there are thermal pads that sticks. Exercise care.
-7. Remember the position of the three thermal pads - they are exactly under the three relay banks.
+3. The Tuner Unit is covered by a metal cover. Remove the four screws holding the metal cover and open it.
+4. Carefully remove the control cable (yellow arrow). Remember the lid holding it (violet star)
+5. Carefully remove the two coax cables (blue arrows)
+6. Remove the screws that attaches the tuner unit (red arrows)
+7. **Extra Carefully** remove the tuner unit by tilting it - there are thermal pads that sticks. Exercise care.
+8. Remember the position of the three thermal pads - they are exactly under the three relay banks.
 
 ![ft-991a-tuner-unit-3](https://user-images.githubusercontent.com/3044503/81485912-6854f700-9227-11ea-821f-ebfa7e64a5a6.jpg)
 
