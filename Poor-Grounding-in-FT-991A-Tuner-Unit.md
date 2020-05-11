@@ -24,16 +24,22 @@ Removing the Tuner Unit is pretty straightforward.
 
 1. Remove the side strap
 2. Remove the bottom cover
-3. The Tuner Unit is covered by a metal cover. Remove the four screws holding the metal cover and open it.
+3. The Tuner Unit is covered by a metal cover. Remove the four screws holding the metal cover and open it. Disregard the RTL-SDR in the picture, heh.
+
+![ft-991a-tuner-unit-2](https://user-images.githubusercontent.com/3044503/81561693-f46f3780-9369-11ea-9d32-1d74e4e97ad0.jpg)
+
+*Tuner Unit screws*
+
 4. Carefully remove the control cable (yellow arrow). Remember the lid holding it (violet star)
 5. Carefully remove the two coax cables (blue arrows)
 6. Remove the screws that attaches the tuner unit (red arrows)
-7. **Extra Carefully** remove the tuner unit by tilting it - there are thermal pads between the board and the chassis - and they stick. Move the board to unstuck it and remove from the radio.
-8. Notice the position of the three thermal pads - they are exactly under the three relay banks.
 
 ![ft-991a-tuner-unit-3](https://user-images.githubusercontent.com/3044503/81485912-6854f700-9227-11ea-821f-ebfa7e64a5a6.jpg)
 
 *Tuner unit removal. Image credits: Waruna Illukpitiya, 4S6WLX*
+
+7. **Extra Carefully** remove the tuner unit by tilting it - there are thermal pads between the board and the chassis - and they stick. Move the board to unstuck it and remove from the radio.
+8. Notice the position of the three thermal pads - they are exactly under the three relay banks.
 
 After removing, check the flip side:
 
