@@ -20,6 +20,8 @@ To my shock, it was indeed the case - at the bottom side of the board, the "sold
 
 # Fixing it
 
+Estimated time: **30-45 minutes**.
+
 Removing the Tuner Unit is pretty straightforward.
 
 1. Remove the side strap
