@@ -28,8 +28,8 @@ Removing the Tuner Unit is pretty straightforward.
 4. Carefully remove the control cable (yellow arrow). Remember the lid holding it (violet star)
 5. Carefully remove the two coax cables (blue arrows)
 6. Remove the screws that attaches the tuner unit (red arrows)
-7. **Extra Carefully** remove the tuner unit by tilting it - there are thermal pads that sticks. Exercise care.
-8. Remember the position of the three thermal pads - they are exactly under the three relay banks.
+7. **Extra Carefully** remove the tuner unit by tilting it - there are thermal pads between the board and the chassis - and they stick. Move the board to unstuck it and remove from the radio.
+8. Notice the position of the three thermal pads - they are exactly under the three relay banks.
 
 ![ft-991a-tuner-unit-3](https://user-images.githubusercontent.com/3044503/81485912-6854f700-9227-11ea-821f-ebfa7e64a5a6.jpg)
 
@@ -53,7 +53,7 @@ Solder mask is *hard* to remove - you won't be able to remove it using isopropyl
 
 *Continuity test - test 2*
 
-After you got **good connectivity** on your contacts, clean the area with alcohol, remove any residue and reposition the thermal pads *under the relay bank*.
+After you got **good connectivity** on **all four screw contacts**, clean the area with alcohol, remove any residue and reposition the thermal pads *under the relay bank*.
 
 Take the opportunity to clear with alcohol the contact point in the chassis where you will screw the Tuner Unit.
 
