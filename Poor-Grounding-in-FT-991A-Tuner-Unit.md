@@ -79,4 +79,26 @@ Now another think exercise: The RF signal that comes from the down side of the b
 
 Far from optimal.
 
+# FT-DX101D / FT-DX101MP
+
+To my absolute surprise and astonishment, the brand new FT-DX101D / FT-DX101MP are **also affected** by this same issue - How can it be possible an $3k radio ship with such overlook!
+
+Yvo Muniz from [Alpha Telecom](https://www.youtube.com/user/PY2YVO/videos?view=0&sort=dd&flow=grid) was [repairing an FT-DX101D that had an PCB holed out due to electrical discharge](https://www.youtube.com/watch?v=YJQVgJkTf-w). In 101D, it happens that the RF connectors goes out in the Tuner Unit board. So in order to repair the board he went to examine against the existence of solder mask / varnish in solder pads.
+
+Well - it was true. See the pictures for yourself.
+
+![FT-DX101D Tuner Unit - Poor grounding in Tuner Unit - Ground pads covered by varnish/lacquer](https://user-images.githubusercontent.com/3044503/83423910-050f4c80-a402-11ea-8661-015c986c0b4f.jpeg)
+
+*FT-DX101D Tuner Unit - Poor grounding in Tuner Unit - Ground pads covered by varnish/lacquer.*
+
+*Image: Yvo Muniz, [Alpha Telecom](https://www.youtube.com/user/PY2YVO/videos?view=0&sort=dd&flow=grid)*
+
+![FT-DX101D Tuner Unit - Poor grounding in Tuner Unit - Removing lacquer from ground pads](https://user-images.githubusercontent.com/3044503/83423444-5d921a00-a401-11ea-9861-a7e9828f49ad.jpeg)
+
+*FT-DX101D Tuner Unit - Poor grounding in Tuner Unit - Removing varnish/lacquer from grounding pads.*
+
+*Image: Yvo Muniz, [Alpha Telecom](https://www.youtube.com/user/PY2YVO/videos?view=0&sort=dd&flow=grid)*
+
+So I would strongly recommend checking your brand new equipment, as well your 991/991A too - seems to be a poor manufacturing/QA/QE issue.
+
 Hope that helps; 73 de PY2RAF.
