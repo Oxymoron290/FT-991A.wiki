@@ -36,3 +36,6 @@ Usually, only if your SWR with the Tuner disengaged is higher than 1.5. Otherwis
 # 9. My ATU discovered the best SWR setting, I have the `TUNE` indication, but I'm presented `HI SWR`!
 1. Redo 4.1
 2. If after redoing 4.1 the issue persist, your culprit is a grounding issue in the Tuner board. Check [this article](/rfrht/FT-991A/wiki/Poor-Grounding-in-FT-991A-Tuner-Unit)
+
+# 10. My FT-450 has a button where I push and it outputs a low-power constant-power carrier to use with my external ATU! Does the 991 provides such functionality?
+No, there's no such button function in the 991/A even buried into the menus.
