@@ -40,6 +40,6 @@ The ramp-up ramp-down profiles are practically the same - didn't find any notice
 A year later, radio is doing great, withstanding the Brazilian summer, 4 minute full-power 100W SSTV TX, RTTY, FT8 in full power in both V/HF bands and doing great. No degradation in fan so far.
 
 # What about the Noctua?
-Noctua has a fan that fits the same factory size (60x60x25), in its [nf-a6x25-flx](https://noctua.at/en/nf-a6x25-flx/specification) product. However, it is a no-no. Keep reading.
+Noctua is a reputed company known for its silent fans. They sell a fan that fits the same factory size (60x60x25), in its [nf-a6x25-flx](https://noctua.at/en/nf-a6x25-flx/specification) product. However, it is a no-no for the FT-991/A. Keep reading.
 
 The original Panasonic blows 21.8 CFM, while the Noctua fan is rated 29,2 m³/h - which results in 17.18 CFM, which is way below the original fan. I find that extremely concerning and is a blocker - and I do not recommend anyone using the Noctua fan in your 991s.
