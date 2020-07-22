@@ -18,7 +18,7 @@ By reading the FT-991A schematic, I see:
 
 The fan is a two-lead powered and has no tach (speed sensor) feedback.
 
-![[FT-991A Fan Control Schematic](https://user-images.githubusercontent.com/3044503/88229122-9783dd80-cc46-11ea-8bfe-f145273483e4.png)](https://user-images.githubusercontent.com/3044503/88229122-9783dd80-cc46-11ea-8bfe-f145273483e4.png)
+[![FT-991A Fan Control Schematic](https://user-images.githubusercontent.com/3044503/88229122-9783dd80-cc46-11ea-8bfe-f145273483e4.png)](https://user-images.githubusercontent.com/3044503/88229122-9783dd80-cc46-11ea-8bfe-f145273483e4.png)
 
 *FT-991A Fan Control Schematic. Click to enlarge.*
 
