@@ -14,7 +14,13 @@ By reading the FT-991A schematic, I see:
 2. Q4030 (a SPDT switch) selects either `THVU` or `THHF` signals, selected by the Main Unit `HFB` signal.
 3. Q4030 COM signal feeds Q4032 LM2902 OpAmp (and `TH` signal, to the CPU), bias a few more transistors and finally delivers the power to the fan.
 
+**Important**: There's no *ground lead*!! Both leads are controlled by the OpAmps.
+
 The fan is a two-lead powered and has no tach (speed sensor) feedback.
+
+![[FT-991A Fan Control Schematic](https://user-images.githubusercontent.com/3044503/88229122-9783dd80-cc46-11ea-8bfe-f145273483e4.png)](https://user-images.githubusercontent.com/3044503/88229122-9783dd80-cc46-11ea-8bfe-f145273483e4.png)
+
+*FT-991A Fan Control Schematic. Click to enlarge.*
 
 # Replacing
 The replacement is super straightforward.
