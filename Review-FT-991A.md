@@ -2,7 +2,7 @@
 
 This a living and updated version of my original FT-991A review that [I wrote in eHam](https://www.eham.net/reviews/view-product?id=12025) stating my impressions of the equipment.
 
-Last reviewed: May 04, 2020
+Last reviewed: Jul 30, 2020
 
 ## CONTEXT
 
@@ -119,6 +119,8 @@ The User Interface (read: Usability) is not the best one. Takes some time to mas
 
 If you are a button and knobs person, **steer clear from this equipment** - Otherwise it will result in one of those disgruntled rants and reviews - and selling the radio at a loss. Be smart. Make good and well-informed decisions.
 
-I'm ranking it 5/5. Very satisfied with the equipment after a full year of operation.
+Finally - Radio has been moved, transported, abused, opened, hacked, transmitted for long periods - in high power settings, made great contacts, good friends, memorable QSOs, tried FT8, RTTY, SSB, FM, C4FM, SSTV, FreeDV, from 160m to 70 cm - and still performs without a glitch, like new. Zero defects so far.
+
+Very satisfied with the equipment after busy year and half of operation. I'm ranking it 5/5 - couldn't be different.
 
 73 de PY2RAF.
