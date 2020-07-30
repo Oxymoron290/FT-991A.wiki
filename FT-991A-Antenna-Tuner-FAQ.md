@@ -1,10 +1,10 @@
 # FT-991A Antenna Tuner FAQ
 
 # 1. What is this Tuner for?
-Your FT-991A expects to transmit to a nominal 50 Ohm Antenna - however, this is not always possible. The FT-991A internal antenna tuner tries to match the best combination in its electronic components (capacitors and inductors) to try to bring your radiant system between 16-150 Ohm (max. SWR 1:3) to the nominal expected 50 Ohm to your transceiver.
+Your FT-991A expects to transmit to a nominal 50 Ohm Antenna - however, this is not always possible. The FT-991A internal antenna tuner tries to match the best combination in its electronic components (capacitors and inductors) to try to bring your radiant system between 16-150 Ohm (max. SWR 3:1) to the nominal expected 50 Ohm to your transceiver.
 
 # 2. What are the limitations of the built-in antenna tuner?
-* The built-in tuner is only capable to match up to 1:3 of SWR mismatch. Some antennas has an intrinsic high impedance (like G5RV) which is outside the internal tuner capability, and thus the internal tuner might not be able unable to tune it.
+* The built-in tuner is only capable to match up to 3:1 of SWR mismatch. Some antennas has an intrinsic high impedance (like G5RV) which is outside the internal tuner capability, and thus the internal tuner might not be able unable to tune it.
 * Also, the internal tuner works only in HF 1.8-30 MHz and 6m (50 MHz) bands. 144 and 430 MHz bands are not covered by internal ATU.
 
 # 3. How do I check my SWR?
