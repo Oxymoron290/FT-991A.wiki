@@ -38,7 +38,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 * Backlit buttons - A breeze to operate in dark rooms / night operation.
 
-* **Two** independent CAT ports - One in the USB port, other in the DB-9 RS-232 port, completely independent so you can avoid the Virtual Serial Splitter Port.There’s an third port (the “Standard” COM USB port) that is also independent and is exclusive for PTT control using DTR/RTS signal. [More information here](https://forums.qrz.com/index.php?threads/whats-the-use-for-the-usbs-standard-com-port-in-yaesu-radios.695604/).
+* **Two** independent CAT ports - One in the USB port, other in the DB-9 RS-232 port, completely independent so you can avoid the Virtual Serial Splitter Port.There’s an third port (the “Standard” COM USB port) that is also independent and is exclusive for PTT control using DTR/RTS signal. [More information here](https://github.com/rfrht/FT-991A/wiki/Two-CAT-ports-in-FT-991A).
 
 ## WHAT I LIKE
 
