@@ -39,3 +39,6 @@ Usually, only if your SWR with the Tuner disengaged is higher than 1.5. Otherwis
 
 # 10. My FT-450 has a button where I push and it outputs a low-power constant-power carrier to use with my external ATU! Does the 991 provides such functionality?
 No, there's no such button function in the 991/A even buried into the menus.
+
+# 11. Does my RX signal traverses the Antenna Tuner?
+No. The signal only passes through the ATU during Transmission and *if* the ATU is enabled. During RX, the signal is diverted right after the antenna connector to the Main Unit, where it is processed.
