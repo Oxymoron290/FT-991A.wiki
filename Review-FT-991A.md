@@ -70,9 +70,9 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 * A TX timer - It would be a useful feature, especially when using repeaters - So you could monitor for how long have you been on the air and avoid the long TXs and sudden find out that the repeater went TOT and you lost half of your QSO :-P. In the end, [I built mine](https://github.com/rfrht/Yaesu-OLED-TX-Timer).
 
-* No FM equalizer - The Equalizer works only for SSB and AM
+* No Equalizer, DNR or Voice Recorder in FM mode - The Equalizer, DNR or Voice Recorder works only in SSB/AM/CW. The reason? These are functions provided by the DSP - and the FM signal is diverted from the DSP and treated in a 100%-discrete stage. Simply not possible. Bummer.
 
-* No VHF/UHF attenuator
+* No VHF/UHF selectable Attenuator or Amplifier
 
 * A general temperature monitor - Shame on you again, Yaesu - I do see a THRM pin traveling to the CPU.
 
@@ -103,24 +103,24 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
     * 100 memories - WTH?!! My VX-8 is capable of 999 memories!
 
-    * No TX power config on memory entry: I would like to be able to configure the TX power on individual memory entries (hint: VX-8 does it)
+    * No TX power config on memory entries: I would like to be able to configure the TX power on individual memory entries (hint: VX-8 does it)
 
 ## CLOSING REMARKS
 
 Over the course of my fiddling with FT-991A I also found a few firmware bugs - I have documented them in [QRZ Forum](https://forums.qrz.com/index.php?threads/the-ft-991-a-firmware-issue-thread.667550/), hoping Yaesu fixes them in a further release.
 
-Don’t expect an rich, full, round, heavy, <insert adjective here> sound from its speaker - this is a compact radio - don’t forget about it. If you are not operating on-the-go or outdoors, do yourself a favor and attach an external speaker (I love Yamaha NS-AP2600, a few bucks in eBay) to your equipment - Then expect it to sound even better than your $TUBE or $LARGE transceiver.
+Don’t expect an rich, full, round, heavy, <insert adjective here> sound from its speaker - this is a compact radio - don’t forget about it. If you are not operating on-the-go or outdoors, do yourself a favor and attach an external speaker (I love Yamaha NS-AP2600, a few bucks in eBay) to your equipment - Then expect it to sound even better than your $TUBE or $LARGE plenty-of-real-estate-for-speaker transceiver. It definitely can sound great - but give it a good external speaker.
 
-The fan kicks in on-demand and responds to the equipment’s temperature. It is completely stopped (and silent) if cold enough and ramps up in speed according to the temperature near the finals. I do find the fan a bit noisy to my taste - And I replaced it with a quieter one. Also documented in [QRZ Forum](https://forums.qrz.com/index.php?threads/rfc-ft-991a-fan-mod.665198/).
+The fan kicks in on-demand and responds to the equipment’s temperature. It is completely stopped (and silent) if cold enough and ramps up in speed according to the temperature near the finals. I do find the fan a bit noisy to my taste - And I replaced it with a quieter one. Also documented in [this article](https://github.com/rfrht/FT-991A/wiki/FT-991A-Fan-modification/).
 
 There are a few items that could surely have been done better or well thought.
 
-The User Interface (read: Usability) is not the best one. Takes some time to master it. After you get it sorted out in your head, you will be able to have a enjoyable radio experience - But, again, will take _time and tinkering_. **Read the manual**. Explore. Be adventurous. If you FUBAR’ed, do a master reset. And no, it is not your FT-101E or TS-440.
+The User Interface (read: Usability) is not the best or more intuitive one. Takes some time to master it. After you get it sorted out in your head, you will be able to have a enjoyable radio experience - But, again, will take _time and tinkering_. **Read the manual**. Explore. Be adventurous. If you FUBAR’ed, do a master reset. And no, it is not your FT-101E or TS-440.
 
 If you are a button and knobs person, **steer clear from this equipment** - Otherwise it will result in one of those disgruntled rants and reviews - and selling the radio at a loss. Be smart. Make good and well-informed decisions.
 
 Finally - Radio has been moved, transported, abused, opened, hacked, transmitted for long periods - in high power settings, made great contacts, good friends, memorable QSOs, tried FT8, RTTY, SSB, FM, C4FM, SSTV, FreeDV, from 160m to 70 cm - and still performs without a glitch, like new. Zero defects so far.
 
-Very satisfied with the equipment after busy year and half of operation. I'm ranking it 5/5 - couldn't be different.
+Very satisfied with the equipment after busy year and half ~~hassling~~ of operation. I'm ranking it 5/5 - couldn't be different.
 
 73 de PY2RAF.
