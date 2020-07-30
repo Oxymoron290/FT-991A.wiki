@@ -28,7 +28,9 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 * It is **great** to shrug at those operators that have that awful habit to tune over the active QRG - Just push the “DNF” button and poof - the annoying tuning is gone, for good.
 
-* The CAT command set: It got virtually all the functions of the radio covered by CAT commands. Gives plenty of headraoom to hack and interface with the radio!
+* The CAT command set: It got virtually all the functions of the radio covered by CAT commands. Gives plenty of headroom to hack and interface with the radio!
+
+* Still on CAT: Yaesu remote command (CAT) is extremely easy and straightforward to use, to the point that you can control you radio even with a Windows Batch file. Comparing with CAT, Icom's CI-V is a lot less intuitive.
 
 * The RX: When comparing with my FT-840, the 991A was able to get some signals that were slightly faint on 840 with more clarity (even without using DSPs or amplifiers).
 
