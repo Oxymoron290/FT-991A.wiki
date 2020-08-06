@@ -51,7 +51,9 @@ After removing, check the flip side:
 
 Do the continuity tests on *all four* ground connections. If yours has no solder mask in any of them, reassemble your equipment. Otherwise... Keep reading.
 
-Solder mask is *hard* to remove - you won't be able to remove it using isopropyl alcohol - So I went to remove it using a sharp and delicate knife, and gently removing the lacquer from the contacts, on all four contact points.
+This lacquer is *hard* to remove - I did not have isopropyl alcohol, don't know if is it effective to dilute it - So I removed it using a sharp and delicate knife, and gently removing the lacquer from the contacts, on all four contact points.
+
+After you got **good connectivity** on **all four screw contacts**, clean the area with alcohol, remove any residue and reposition the thermal pads *under the relay bank*.
 
 ![ft-991a-tuner-unit-fixed-grounding-1](https://user-images.githubusercontent.com/3044503/81485536-1d85b000-9224-11ea-9d41-f231711b896d.jpg)
 
@@ -61,9 +63,7 @@ Solder mask is *hard* to remove - you won't be able to remove it using isopropyl
 
 *Continuity test - test 2*
 
-After you got **good connectivity** on **all four screw contacts**, clean the area with alcohol, remove any residue and reposition the thermal pads *under the relay bank*.
-
-Take the opportunity to clear with alcohol the contact point in the chassis where you will screw the Tuner Unit.
+Take the opportunity to clear with alcohol the contact point **in the chassis** where you will screw the Tuner Unit.
 
 Reassemble the tuner unit, don't forget to reconnect the Control Cable, the Lid and the two coaxial cables. Ensure to give a good (not excessive) torque on the screws.
 
@@ -71,11 +71,11 @@ Close the equipment and that's it.
 
 # Why did this cause the failure?
 
-- But what about the screw? It has a copper pad that makes contact with the screw!
+- But what about the screw? It has a copper ground pad in the board upper side that makes contact with the screw and it is attached to the chassis - that should be enough to conduct the energy right?
 
 Well - technically yes. The board is grounded to the chassis: However, it uses two different contacts: The board makes contact with the screw, and the screw with the chassis. And this is good enough for DC power. But remember, we are talking about Radio Frequency grounding. Keep reading.
 
-Now another think exercise: The RF signal that comes from the down side of the board and needs to go to the ground: It comes from the lead, goes to the track - and the track does not make any direct contact to the chassis - so it have to surface to the other side of the board through a (small) via, get to the other side, enter the track, flow to the screw - which finally gets contact with the chassis.
+Now another think exercise: The RF signal that comes from the **bottom side** of the board and needs to go to the ground: It comes from the component lead, enters the track - and the track does not make any direct contact to the chassis - so the signal have to emerge to the upper side of the board through a (very small) via, enter the upper side track, flow to the screw - which finally gets contact with the chassis and is drained.
 
 Far from optimal.
 
