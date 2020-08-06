@@ -8,7 +8,7 @@ I have seen [floating over the internet](https://www.facebook.com/groups/4956778
 
 Initially I was skeptical of it - this looked like something too stupid and hey, mine is a 2018 FT-991A! - until I the day I needed to do a test in 7.290, a tad higher in 40m band and with higher VSWR and used the radio tuner. As soon I hit the PTT the `HI SWR` started flashing - and I went to investigate.
 
-To my shock, it was indeed the case - at the bottom side of the board, the "soldered" contacts that are supposed to provide a better contact with the chassis, are all **covered by solder mask**!
+To my shock, it was indeed the case - at the bottom side of the board, the "soldered" contacts that are supposed to provide a better contact with the chassis, are all **covered by some kind of varnish/lacquer**!
 
 ![ft-991a-tuner-unit-bad-grounding-1](https://user-images.githubusercontent.com/3044503/81485533-1c548300-9224-11ea-9e50-88a2408256ec.jpg)
 
