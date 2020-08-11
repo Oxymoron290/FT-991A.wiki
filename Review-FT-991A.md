@@ -123,8 +123,8 @@ The User Interface (read: Usability) is not the best or more intuitive one. Take
 
 If you are a button and knobs person, **steer clear from this equipment** - Otherwise it will result in one of those disgruntled rants and reviews - and selling the radio at a loss. Be smart. Make good and well-informed decisions.
 
-Finally - Radio has been moved, transported, abused, opened, hacked, transmitted for long periods - in Full power settings, made great contacts, good friends, memorable QSOs, tried FT8, RTTY, SSB, FM, C4FM, SSTV, FreeDV, from 160m to 70 cm - and still performs without a glitch, like new. Zero defects so far.
+Finally - Radio has been moved, transported, abused, opened, hacked, transmitted for long periods - in Full power settings, made great contacts, good friends, memorable QSOs, tried FT8, RTTY, SSB, FM, C4FM, SSTV, FreeDV, from 160m to 70 cm - and still performs without a glitch, like new.
 
-Very satisfied with the equipment after busy year and half ~~harrassing~~ of operation. I'm ranking it 5/5 - couldn't be different.
+Very satisfied with the equipment after busy year and half ~~harrassing it~~ of operation. I'm ranking it 5/5 - couldn't be different.
 
 73 de PY2RAF.
