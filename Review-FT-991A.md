@@ -54,7 +54,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 * No provisions for FM broadcast - This in my opinion is a great design choice, because the bandpass filters just shapes out the FM BC range, resulting in a quieter operation in VHF band.
 
-* The Scope - While first I sort of frowned at the spectrum analyzer, this is actually very useful: Works real good and have a maximum 1 MHz BW, 500 kHz to each side from the center frequency. Good to find action when you are not in the mood to turn on the computer and panadapter.
+* The Scope - While first I sort of frowned at the spectrum analyzer, this is actually useful: Works good and have a selectable bandwidth, from 50 kHz to maximum 1 MHz wide, 500 kHz to each side from the center frequency. Good to find action when you are not in the mood to turn on the computer and panadapter.
 
 * The overall radio project - I have reviewed the schematics when working my Panadapter project and so far I have not found any component that is out of production - This is a recent and well thought PCB & component selection project.
 
@@ -62,7 +62,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 * The SWR meter: Also works for 2M and 70 cm! GOOD to know and keep your radio in a safe operative envelope.
 
-* The reports: Ham radio operators have this ONLY vanity, actually what makes us spend the gross of our QSJ: They want to be well heard and hear back complimentary reports. I have got a lot ;-)
+* The reports: Ham radio operators have this ONLY vanity, actually what makes us spend the gross of our QSJ: They want to be well heard and hear back complimentary reports. I have got a lot of both ;-)
 
 * Yaesu Support: I was answered on every question that I sent them. /me tips his hat at Rodger.
 
