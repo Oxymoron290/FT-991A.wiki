@@ -16,7 +16,11 @@ This time, I wanted a good and comfortable station, without consuming much space
 
 My first contenders were the FT-857D and IC-7100.
 
-After consulting my company's internal ham radio list, I was really leaning toward the IC-7100. However, after pondering that with $300 more I could buy a FT-991A, and being very well aware of the horror stories of blown finals in FT-991 (and a LOT of eHam reading), I stuck to FT-991A.
+After consulting my company's internal ham radio list, I was really leaning toward the IC-7100 instead of the (now discontinued) FT-857D. The 7100 winning factors were: 1) Newer project; 2) Remote head; 3) USB interfacing, eliminating the need of SignaLink-alike interface.
+
+Then I learned about the 991A. And the 7100 flops to me were: 1) Lack of ATU; 2) Some eHam reviews stated that remote head operation feels... cheap; 3) 7100 finals are RD70HHF1.
+
+On the other hand, 991A 1) provided an ATU, 2) band scope (not as cooler as 7300), 3) newer project, 4) I have a Yaesu background - so after pondering that with $300 more I could buy a FT-991A, and being very well aware of the horror stories of blown finals in FT-991 (non-A version) and a LOT of eHam reading, I stuck to FT-991A.
 
 The IC-7300 was not considered because it lacks VHF/UHF coverage. And I was sorta bummed for Icom using RD70HHF (in 7100 and 7300) finals instead of RD100HHF like the 991A does.
 
