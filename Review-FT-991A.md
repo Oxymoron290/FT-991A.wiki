@@ -58,7 +58,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 * The overall radio project - I have reviewed the schematics when working my Panadapter project and so far I have not found any component that is out of production - This is a recent and well thought PCB & component selection project.
 
-* The Antenna Tuner: Works fine, works good!
+* The Antenna Tuner: Works fine, works good - but there's a good possibility that yours has a [grounding issue in the Tuner board](https://github.com/rfrht/FT-991A/wiki/Poor-Grounding-in-FT-991A-Tuner-Unit). Good news is you can fix it yourself.
 
 * The SWR meter: Also works for 2M and 70 cm! GOOD to know and keep your radio in a safe operative envelope.
 
@@ -123,8 +123,8 @@ The User Interface (read: Usability) is not the best or more intuitive one. Take
 
 If you are a button and knobs person, **steer clear from this equipment** - Otherwise it will result in one of those disgruntled rants and reviews - and selling the radio at a loss. Be smart. Make good and well-informed decisions.
 
-Finally - Radio has been moved, transported, abused, opened, hacked, transmitted for long periods - in high power settings, made great contacts, good friends, memorable QSOs, tried FT8, RTTY, SSB, FM, C4FM, SSTV, FreeDV, from 160m to 70 cm - and still performs without a glitch, like new. Zero defects so far.
+Finally - Radio has been moved, transported, abused, opened, hacked, transmitted for long periods - in Full power settings, made great contacts, good friends, memorable QSOs, tried FT8, RTTY, SSB, FM, C4FM, SSTV, FreeDV, from 160m to 70 cm - and still performs without a glitch, like new. Zero defects so far.
 
-Very satisfied with the equipment after busy year and half ~~hassling~~ of operation. I'm ranking it 5/5 - couldn't be different.
+Very satisfied with the equipment after busy year and half ~~harrassing~~ of operation. I'm ranking it 5/5 - couldn't be different.
 
 73 de PY2RAF.
