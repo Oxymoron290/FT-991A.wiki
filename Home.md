@@ -15,7 +15,7 @@ Here's a compilation of a few materials that I have produced - hope it is of hel
 | **[Embedding an Panadapter to your FT-991A](https://github.com/rfrht/FT991A-PAT/wiki)** | **[Using your PC to control your FT-991A and mix the audio](https://github.com/rfrht/Voicemeeter-FT-991A)** |
 | **[Do-It-Yourself the FH-2 Remote Control](https://github.com/rfrht/RFH-2)** | **[A timer to keep your long QSOs under reins](https://github.com/rfrht/Yaesu-OLED-TX-Timer)** |
 | **[FT-991A Automatic Tuner Grounding Issues](https://github.com/rfrht/FT-991A/wiki/Poor-Grounding-in-FT-991A-Tuner-Unit)** | **[Using FT-991A Filters for a better FT8 operation](https://github.com/rfrht/FT-991A/wiki/Using-FT-991A-Filters-to-Improve-your-FT-8-Reception)** |
-| [**FT-991A PTT and Audio Routing**](https://github.com/rfrht/FT-991A/wiki/FT-991A-Audio-routing-&-selection) | [**FT-991A Fan Modification**](https://github.com/rfrht/FT-991A/wiki/FT-991A-Fan-modification) |
+| [**FT-991A PTT and Audio Routing**](https://github.com/rfrht/FT-991A/wiki/FT-991A-Source-Selection-and-PTT-Settings-for-Transmission) | [**FT-991A Fan Modification**](https://github.com/rfrht/FT-991A/wiki/FT-991A-Fan-modification) |
 
 ## Ramblings
 | [FT-991A Front-End Preselectors (pre-BPF)](https://github.com/rfrht/FT991A-PAT/wiki/appendix-preselector-rx-stage-characteristics) | [FT-991A DSP, filters and noise treatment](https://github.com/rfrht/FT-991A/wiki/Fix-USB-Driver-in-Yaesu-Equipments) |
