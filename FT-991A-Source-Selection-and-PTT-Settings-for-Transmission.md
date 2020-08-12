@@ -21,7 +21,7 @@ This is done on the front mic port, when you press the push-to-talk button. Some
 The RTTY/Data port also provides a transmit pin/function. The radio enters the transmit mode when the `PTT` Pin (pin is shorted to ground. This port provides a good way to create a footswitch if you are working with audio fed to the radio via the USB port or RTTY/Data port.
 
 ## DTR or RTS
-The **USB Standard COM port** provides PTT control as well - Select either `DTR` or `RTS` in menu configuration `060 - PC Keying`.
+These are accessible via the **USB Standard COM port**. Especially useful to command a PTT event without competing with the Enhanced USB port.
 
 ## MOX
 This is done in the LCD screen. When you hit the **MOX** function to On, the radio enters the transmit mode.
