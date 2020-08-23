@@ -49,9 +49,16 @@ Or yet: "That resistor is undersized, let's use a resistor with higher wattage".
 
 Let's talk about each ill-informed (and non-educated) guesses.
 
+### I fixed with a standard resistor just like the Youtube video and it worked!
+Congratulations - You are definitely receiving. Did cross your mind that jumping a wire across the pads would also make the radio receive again?
+
+**HOWEVER** by substituting the chip resistor with the common through hole resistor you have botched all the effort that the designer put in your radio to keep RX chain silent, matched, efficient. You paid almost a grand for this radio, are you going to crap its reception with this hack? Do. Not. The film in common resistors has a wound pattern which causes it to act like... An Inductor. Do you know what an inductor does in Radio Frequency? It *eats* the signal. Oh, that legs, that long legs - you are also adding a lot of *parasitic capacitance*, detuning what the designer worked his arse to keep under reins. Detune = Changing impedance. Impedance mismatch = loss of signal and performance. You are friggin deafening your radio.
+
+Your radio does not deserve that. Show some respect to your money.
+
 ### "What about DXpeditions, with several stations working nearby"
 
-Any serious DXpedition works with - surprise - *band pass filters*, which allows to filter out the neighboring strong signal and not overload (or.. burn) the nearby station at other band. With good BPFs, *it is even possible to share the same antenna at the same time with two transmitters*! Check [DXEngineering](https://www.dxengineering.com/search/product-line/low-band-systems-hf-transmit-band-pass-filters?autoview=SKU&sortby=Default&sortorder=Default) or [Vibroplex](http://www.vibroplex.com/contents/en-us/d86.html) for some Bandpass Filters.
+Any serious DXpedition works with - surprise - *band pass filters*, which allows to filter out the neighboring strong signal at other band and not overload (or.. burn) the nearby station at other band. With good BPFs, *it is even possible to share the same antenna at the same time with two transmitters*! Check [DXEngineering](https://www.dxengineering.com/search/product-line/low-band-systems-hf-transmit-band-pass-filters?autoview=SKU&sortby=Default&sortorder=Default) or [Vibroplex](http://www.vibroplex.com/contents/en-us/d86.html) for some Bandpass Filters.
 
 ### "Hey we work in a Club station and several stations are nearby and active at the same time"
 
