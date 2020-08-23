@@ -1,5 +1,5 @@
 # Issue
-There are few articles floating over the internet reporting FT-991 or FT-991A gone deaf after exposed to nearby transmitting stations - With the catch that the radio receives again if radio is either in AMP1 or AMP2 modes. The radio only works if the Attenuator Circuit State is Off, as per the below table:
+There are few articles floating over the internet reporting FT-991 or FT-991A gone deaf after exposed to nearby transmitting stations - With the catch that the radio receives again if radio is either in AMP1 or AMP2 modes. The radio only works if the Attenuator Circuit State is `Off`, as per the below table:
 
 | IPO Mode | ATT Mode | Attenuator Circuit state |
 | :--: | :--: | :--: | 
