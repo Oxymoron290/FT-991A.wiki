@@ -13,7 +13,7 @@ There are few articles floating over the internet reporting FT-991 or FT-991A go
 *Attenuator Circuit Truth Table*
 
 # Resolution
-The original `R1005` resistor is a out-of-production Kamaya, RMC Series, 150 Ohm, 0805-size, Thick Film, Automotive grade, +- 5% tolerance, 1/10 W. This component is not stocked at Digi-Key or Mouser.
+The original `R1005` resistor is an out-of-production [Kamaya RMC1/10-151JTP](http://www.kamaya.co.jp/upload/products_pdf/kamaya_products(RMC)_english_20170424_100617.pdf), RMC Series, 150 Ohm, 0805-size, Thick Film, Automotive grade, +- 5% tolerance, 1/10 W. This component is not stocked at Digi-Key or Mouser.
 
 However - there's a direct replacement that meet or exceed the criteria.
 
@@ -71,24 +71,51 @@ No. Don't. Be well informed. Be smart. If using simultaneous nearby stations, pr
 I would invite you to check your <blah> radio sensitivity - and then compare with 991's sensitivity.
 
 ### "zomg what an Yaesu design failure, how come"
-
 While this was designed by humans - and humans are prone to failures - Only FT-991 and FT-991A uses this 1/10 W resistor, while FT-891, FT-DX1200, FT-DX3000, FT-2000 uses the same 150 R resistor - though in ¼ W variants. Other than this discrepancy, this initial signal treatment (let's call it *front porch*) borrows **the same design across these six different radios** - And all, but the FT-DX3000 uses even the same Surge Arrestor, the [1608SGX](https://picodenshi.com/wp-content/uploads/2016/01/1608-SGX.pdf). So, *why did Yaesu change the F..ancy resistor*?
 
-I don't really know - but this front porch circuit is a tried and tested (read: mature) design, across several other Yaesu equipments - and we all know that Japaneses are extremely conservative - Only FT-991 and FT-991A features this specific component change. Why change? It surely has a reason. My hunch is that it is designed to do exactly what happened: have the resistor damaged open if conditions are adverse instead of more expensive or extensive damage ahead in the receiving chain.
+I don't really know - but this front porch circuit is a tried and tested (read: mature) design, across several other Yaesu equipments - and we all know that Japaneses are extremely conservative - Only FT-991 and FT-991A features this specific component change. Why change? It surely has a reason. My hunch is that it is designed to do exactly what happened: have the resistor damaged open if conditions are adverse instead of more expensive or extensive damage ahead in the receiving chain. 
 
-### Where is the "protection" when the attenuator is not enabled?
-Take a look at the below circuit:
+In other words: **A protection device**. Would you bother so much if was it a blown fuse? It was a blown resistor - which happens to be part of the attenuation circuitry too. Double win.
 
-![FT-991 and FT-991A Front Porch Attenuator Circuit](https://user-images.githubusercontent.com/3044503/90967603-da400c00-e4b7-11ea-915c-3bb6ff600076.png)
+### Where is the FT-991 / FT-991A Protection?
+Let's start with the antenna side - let's talk RX.
 
-See the red line? If the radio has the attenuator off and a strong signal shows up, that signal follows the red line, and if strong enough, will flip the relay just like if the ATT line was active. Think self-defense.
+![FT-991 and FT-991A Antenna Circuitry](https://user-images.githubusercontent.com/3044503/91105092-8c590e80-e645-11ea-9685-f2d5e0bddcc6.png)
 
-The calculated required RF voltage to trip the relay is around two Volts (think again about the nanovolts). And there are some 'jeniuses' talking about the radio withstanding 5.7 V...
+* The signal comes from the Antenna Connector (*blue arrow*) - and the signal is immediately greeted by a [300V Gas Discharge Tube (GDT) surge arrester](https://www.cdiweb.com/datasheets/okaya/rhca4532.pdf) `(D4027)`, to divert any stronger static or voltage that might be present at this stage. Notice the high voltage, it has to withstand the TX voltages (since... antenna connector), so this is why such a high rating. One very important note: GDTs have a limited lifespan and they are not entirely happy to enter in operation - this component is rated 300 discharges in conservative scenario, and only 5 discharges in more aggressive discharges. When exhausting its life time, it will just quit diverting static to the ground.
 
-### "But... What about the surge protector, rated 35V?"
+* Then, the signal moves to the TX/RX relay. This relay defaults to the RX stage (black triangles), following the *green line*. Right after the relay, a back-up 500V GDT `(D1046)` clamps more aggressive voltage discharges. Then, the signal enters a coaxial connector and moves from the **HF/PA Unit** to the **Main Unit**.
 
-That's a **surge protector**. Notice the word surge. Read: Static discharge. That one that builds up in windy and dry weather in your antenna; as well with approaching thunderstorms. Rapid discharge. And not continuous signal like a neighboring transmitting station.
+![FT-991 and FT-991A Main Unit Protection Circuit](https://user-images.githubusercontent.com/3044503/91106702-b1e81700-e649-11ea-8560-5dc1fc414786.png)
+
+Signal comes from **HF/PA Unit** and enters the **Main Unit** (*dark green line*). The first component that the signal will see is a different kind of Surge Arrester - a [1608 SGX Solid-state 35V ESD Supressor Device](https://picodenshi.com/wp-content/uploads/2016/01/1608-SGX.pdf) `(D1002)`. Differently from the hundreds of volts GDTs that you saw next to the antenna, this one is solid state because of the low clamping voltage (35V). Again, this component is also not entirely happy to enter operation, withstanding typically around 500 discharges during its service life span.
+
+A side note - take into account that static charge builds up **quickly** during approaching thunderstorms - check this [static charging from a approaching thunderstorm video]() - it gets past quickly beyond 1 kV potential. How fast to reach mere 35V and causing `(D1002)` to bleed the static (and decrease your arrester life time)? So, **disconnect your antenna** during adverse static scenarios.
+
+Then- the signal gets in a tee. Two important things happens at this tee:
+
+1. The signal goes to the Attenuator relay (*red line*) which will either:
+
+    a) Bypass the attenuator entirely (*orange line*);
+
+    b) Add a 68 ohm load `(R1012)` to the ground to the circuit, attenuating the signal in tandem with the 150 ohm resistor `(R1005)` (*light green*)
+
+2. A signal copy is sent to `(D1004)` - where:
+
+    a) If the attenuator is off (AMP1 or AMP2 modes without ATT engaged)
+
+    b) If the voltage present over there exceeds 2V (*a very strong voltage, nonetheless*)
+
+    c) Then it will be an *emergency mode activation of the attenuator*, by biasing the `(Q1005)` transistor (*yellow line*) and flipping the `(RL1001)` to ATT mode, regardless the absence of the `ATT` signal.
+
+If the radio is powered off, the Attenuator circuit is commuted by default - the relay black triangle depicts the relay default state. More than just attenuating - it is also protecting the radio front-end.
+
+### "But... What about the surge protector rated 35V, where we are talking about 2V over the resistor?"
+
+That's a **surge protector** rated 35V. Notice the word *surge*. Read: Static discharge. That one that builds up in windy and dry weather in your antenna; as well with approaching thunderstorms.
+
+Rapid discharge. And not continuous signal like a neighboring transmitting station - which will (happily) cause to blow your attenuator resistor.
 
 Hope that helps;
 
-`- RF.`
+- RF.
