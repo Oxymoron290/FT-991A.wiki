@@ -98,15 +98,15 @@ Then- the signal gets in a tee. Two important things happens at this tee:
 
     a) Bypass the attenuator entirely (*orange line*);
 
-    b) Add a 68 ohm load `(R1012)` to the ground to the circuit, attenuating the signal in tandem with the 150 ohm resistor `(R1005)` (*light green*)
+    b) Add a 68 ohm ground load `(R1012)` to the circuit, attenuating the signal in tandem with the 150 ohm resistor `(R1005)` (*light green*)
 
-2. A signal copy is sent to `(D1004)` - where:
+2. The signal is also monitored by `(D1004)` (*pink line*) - where:
 
     a) If the attenuator is off (AMP1 or AMP2 modes without ATT engaged)
 
-    b) If the voltage present over there exceeds 2V (*a very strong voltage, nonetheless*)
+    b) If the sensed voltage exceeds 2V (*a very strong voltage, nonetheless*)
 
-    c) Then it will be an *emergency mode activation of the attenuator*, by biasing the `(Q1005)` transistor (*yellow line*) and flipping the `(RL1001)` to ATT mode, regardless the absence of the `ATT` signal.
+    c) **THEN** it will trigger an *emergency mode activation of the attenuator*, by biasing the `(Q1005)` transistor (*yellow line*) and flipping the `(RL1001)` to ATT mode, regardless the absence of the `ATT` signal.
 
 If the radio is powered off, the Attenuator circuit is commuted by default - the relay black triangle depicts the relay default state. More than just attenuating - it is also protecting the radio front-end.
 
