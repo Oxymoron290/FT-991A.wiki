@@ -30,7 +30,7 @@ And how do you expect to remove the failed resistor?
 
 **You can actually fix it**, with the correct part: It's all about the soldering iron! I promise!
 
-If you are in a rush, buy these [$10 USB soldering irons](https://www.amazon.com/dp/B07ZYXYX1F/) at Amazon. It has the needed thin tip to replace and solder the new tiny resistor. Hook it to your computer's USB port or power bank and do the rework. **Pro-Tip**. Disconnect the radio from everything, leave it floating. Some of these USB soldering irons have 5V at the tip - and if the radio is grounded, it can cause a short - and we won't want it.
+If you are in a rush, buy these [$10 USB soldering irons](https://www.amazon.com/dp/B07ZYXYX1F/) at Amazon. It has the needed thin tip to replace and solder the new tiny resistor. Hook it to your computer's USB port or power bank and do the rework. **Pro-Tip**. Disconnect the radio from everything, leave it floating. Some of these USB soldering irons have +5V at the tip - and if the radio is grounded, it can cause a short - and we won't want it.
 
 If you want to do stuff in style, I would suggest to treat yourself an nice [TS100 soldering iron](https://hackaday.com/2017/07/24/review-ts100-soldering-iron/).
 
@@ -52,9 +52,13 @@ Let's talk about each ill-informed (and non-educated) guesses.
 ### I fixed with a standard resistor just like the Youtube video and it worked!
 Congratulations - You are definitely receiving. Did cross your mind that jumping a wire across the pads would also make the radio receive again?
 
-**HOWEVER** by substituting the chip resistor with the common through hole resistor you have botched all the effort that the designer put in your radio to keep RX chain silent, matched, efficient. You paid almost a grand for this radio, are you going to crap its reception with this hack? Do. Not. The film in common resistors has a wound pattern which causes it to act like... An Inductor. Do you know what an inductor does in Radio Frequency? It *eats* the signal. Oh, that legs, that long legs - you are also adding a lot of *parasitic capacitance*, detuning what the designer worked his arse to keep under reins. Detune = Changing impedance. Impedance mismatch = loss of signal and performance. You are friggin deafening your radio.
+**HOWEVER** by substituting the chip resistor with the common through hole resistor you have botched all the effort that the designer put in your radio to keep RX chain silent, matched, efficient. You paid almost a grand for this radio, are you going to crap its reception with this hack? Do. Not - this is not your FT-840. Show some respect.
 
-Your radio does not deserve that. Show some respect to your money.
+The film in common resistors has a wound pattern which causes it to act like... An Inductor. Do you know what an inductor does in Radio Frequency? It *eats* the signal. Oh, that legs, that long legs - you are also adding a lot of *parasitic capacitance*, detuning what the designer worked his arse to keep under reins. Detune = Changing impedance. Impedance mismatch = loss of signal and performance. You are friggin deafening your radio.
+
+"Oh but the resistor hack works, and the radio receives again"
+
+Your radio does not deserve that. Show some respect to your money. Or get back to your Cobra 148 GTL. 10-4?
 
 ### "What about DXpeditions, with several stations working nearby"
 
