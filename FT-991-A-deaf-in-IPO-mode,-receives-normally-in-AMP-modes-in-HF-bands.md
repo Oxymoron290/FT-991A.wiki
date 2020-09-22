@@ -81,6 +81,8 @@ I don't really know - but this front porch circuit is a tried and tested (read: 
 
 In other words: **A protection device**. Would you bother so much if was it a blown fuse? It was a blown resistor - which happens to be part of the attenuation circuitry too. Double win.
 
+Or do you replace your fuses with other ones with higher amp rating at your home to avoid tripping? Does that sound smart to you?
+
 ### Where is the FT-991 / FT-991A Protection?
 Let's start with the antenna side - let's talk RX.
 
