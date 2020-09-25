@@ -23,4 +23,10 @@ Here's a compilation of a few materials that I have produced - hope it is of hel
 | **[My FT-991A review and impressions](https://github.com/rfrht/FT-991A/wiki/Review-FT-991A)** | **[What's the use of the "Standard" COM port?](https://github.com/rfrht/FT-991A/wiki/The-Standard-COM-Port---what-is-that-and-its-use)** |
 | [**Deafened FT991/A after exposed to nearby QRO transmitting station**](https://github.com/rfrht/FT-991A/wiki/FT-991-A-deaf-in-IPO-mode,-receives-normally-in-AMP-modes-in-HF-bands) | |
 
+## Videos
+| [What is and how to use Band Stacking and QMB Memories](https://youtu.be/uquk5Iktyvc) | [Sharing FT-991A COM port using VSPE](https://www.youtube.com/watch?v=RKV0xAf95Q4) |
+| :---: | :---: |
+| [**Configuring Odd-Split Memories (the DUP functionality)**](https://www.youtube.com/watch?v=l78WAuz7Hgc) | [**FT-991A Panadapter insertion loss test**](https://www.youtube.com/watch?v=yeTeMTJRBIg) |
+| [**Demonstrating FT-991A DSP, Filters and DNR**](https://www.youtube.com/watch?v=lmW0YaEmxj0) | [**CAT and Audio control with VoiceMeeter Banana**](https://www.youtube.com/watch?v=UWEsG-L3iVU) |
+
 73 de PY2RAF.
