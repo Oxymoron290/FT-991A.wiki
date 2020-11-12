@@ -39,3 +39,5 @@ Since the radio is expecting the audio to come from the front port, we will now 
 4. Select the **Back** button in the screen
 
 Hope that helps - 73s de PY2RAF.
+
+![](https://rf3.org:8443/q/wink-60m.png)
