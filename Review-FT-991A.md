@@ -2,7 +2,7 @@
 
 This a living and updated version of my original FT-991A review that [I wrote in eHam](https://www.eham.net/reviews/view-product?id=12025) stating my impressions of the equipment.
 
-Last update: Aug 11, 2020
+Last update: Nov 12, 2020
 
 ## CONTEXT
 
@@ -27,10 +27,9 @@ The IC-7300 was not considered because it lacks VHF/UHF coverage. And I was sort
 And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 ## WHAT I LOVE
-
 * ZOMG, the USB port. Both CAT and Virtual Sound Card in the same port is just GREAT: It is a breeze for digital modes, or if you want to save bucks and have your computer to equalize your audio instead of buying 3rd party gear to do your sound effects.
 
-* It is **great** to shrug at those operators that have that awful habit to tune over the active QRG - Just push the “DNF” button and poof - the annoying tuning is gone, for good.
+* It is **great** to shrug at those operators that have that awful habit to tune over the active frequency - Just push the “DNF” button and poof - the annoying tuning is gone, for good.
 
 * The CAT command set: It got virtually all the functions of the radio covered by CAT commands. Gives plenty of headroom to hack and interface with the radio!
 
@@ -48,9 +47,9 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 * The first time I operated the 991A in HF, it was *refreshing*. The DSP shovels off a good lot of the background QRM, ensuring a very comfortable operation. Some may complaint of waterish/bubblish noise - Those will happen with a low signal-to-noise ratio: Well, _no hay milagro:_ It’s a DSP, not a signal maker. Scored a big one, it is of help and make your reception way less tiring with medium-to-low signals.
 
-* I use the notch filter a lot, when working in FT-8 and remove that neighboring QRO station - Works GREAT. Just wish they could have provided a second notch too.
-
 * Very capable DSP: It is the same shipped in the flagship FT-DX101D/MP. Great DNR, Notch filter is awesome, great rejection from nearby stations, NB works fine cleaning my electric fence clicks, autonotch clears almost immediately those pesky tuning stations or birdies. See [this video](https://www.youtube.com/watch?v=lmW0YaEmxj0) that I recorded exploring the 991A DSP functionalities. Fun fact: the 991A DSP [fares even better than the flagship Icom IC-7610](https://youtu.be/_knXvgNWmic?t=1307).
+
+* I use the notch filter a lot, when working in FT-8 and remove that neighboring QRO station - Works GREAT. Just wish they could have provided a second notch too.
 
 * No provisions for FM broadcast - This in my opinion is a great design choice, because the bandpass filters just shapes out the FM BC range, resulting in a quieter operation in VHF band.
 
@@ -63,6 +62,8 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 * The SWR meter: Also works for 2M and 70 cm! GOOD to know and keep your radio in a safe operative envelope.
 
 * The reports: Ham radio operators have this ONLY vanity, actually what makes us spend the gross of our QSJ: They want to be well heard and hear back complimentary reports. I have got a lot of both ;-)
+
+* Built-in protections: The FT-991A sports a [hefty protection against static](https://github.com/rfrht/FT-991A/wiki/FT-991-A-deaf-in-IPO-mode,-receives-normally-in-AMP-modes-in-HF-bands#where-is-the-ft-991--ft-991a-protection), protecting the equipment's RX front-end.
 
 * Yaesu Support: I was answered on every question that I sent them. /me tips his hat at Rodger.
 
@@ -80,13 +81,13 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 * A general temperature monitor - Shame on you again, Yaesu - I do see a THRM pin traveling to the CPU.
 
-* Configurable Touch Buttons - While you can configure the bottom-low row of buttons, well, these are 4 buttons: It would not cost a limb to make a menu screen with the 6 configurable buttons.
+* A full Menu Page of Configurable Touch Buttons - While you can configure the bottom-low row of buttons, well, these are 4 buttons: It would not cost a limb to make a menu screen with the 6 configurable buttons.
 
 * APO - Auto Power Off after some time idle
 
 * Password-protect - My VX-8 also has it.
 
-* 220 MHz - Though RD70HUF2 is not suited for 220 MHz, they could provide lower power output (like other radios does) for this band.
+* 220 MHz - Though RD70HUF2 is not suited for 220 MHz, Yaesu could have provided lower power output (like other radios does) for this band.
 
 ## WHAT THEY COULD HAVE DONE BETTER
 
@@ -96,7 +97,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 * The touch panel - This is a membrane touch, not the real deal like your cellphone
 
-* The rear antenna connectors - It seems that Yaesu sources the connectors in some other manufacturer, it is definitely not a AMP connector. Mine had quality issues as it was poorly machined and I could not attach my antenna. Had to go to maintenance right away after I got the radio.
+* The rear antenna connectors - It seems that Yaesu sources the connectors in some other manufacturer, it is definitely not a AMP connector. Mine had quality issues as [it was poorly machined](https://youtu.be/HQ8OQpU2_qg?t=158) and I could not attach my antenna. Had to go to maintenance right away after I got the radio.
 
 ## WHAT I LOATHE
 
@@ -110,10 +111,9 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
     * No TX power config on memory entries: I would like to be able to configure the TX power on individual memory entries (hint: VX-8 does it)
 
 ## CLOSING REMARKS
-
 Over the course of my fiddling with FT-991A I also found a few firmware bugs - I have documented them in [QRZ Forum](https://forums.qrz.com/index.php?threads/the-ft-991-a-firmware-issue-thread.667550/), hoping Yaesu fixes them in a further release.
 
-Don’t expect an rich, full, round, heavy, <insert adjective here> sound from its speaker - this is a compact radio - don’t forget about it. If you are not operating on-the-go or outdoors, do yourself a favor and attach an external speaker (I love Yamaha NS-AP2600, a few bucks in eBay) to your equipment - Then expect it to sound even better than your $TUBE or $LARGE plenty-of-real-estate-for-speaker transceiver. It definitely can sound great - but give it a good external speaker.
+Don't expect an rich, full, round, heavy, <insert adjective here> sound from its built-in speaker - this is a **compact radio** - don’t forget about it. If you are not operating on-the-go or outdoors, do yourself a favor and attach an external speaker (I love Yamaha NS-AP2600, a few bucks in eBay) to your equipment - Then expect it to sound even better than your $TUBE or $LARGE plenty-of-real-estate-for-speaker transceiver. It definitely can sound great - but give it a good external speaker.
 
 The fan kicks in on-demand and responds to the equipment’s temperature. It is completely stopped (and silent) if cold enough and ramps up in speed according to the temperature near the finals. I do find the fan a bit noisy to my taste - And I replaced it with a quieter one. Also documented in [this article](https://github.com/rfrht/FT-991A/wiki/FT-991A-Fan-modification/).
 
