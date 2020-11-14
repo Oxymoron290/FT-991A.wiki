@@ -7,7 +7,7 @@ Here's a compilation of a few materials that I have produced - hope it is of hel
 | :---: | :---: |
 | **[How and why does Power settings differs across different modes and bands?](https://github.com/rfrht/FT-991A/wiki/FT-991A-Power-Settings-across-Bands-and-Modes)** | **[Fix USB/CAT Driver in Yaesu Equipments](https://github.com/rfrht/FT-991A/wiki/Fix-USB-Driver-in-Yaesu-Equipments)** |
 | **[Getting to know the internal Antenna Tuner](/rfrht/FT-991A/wiki/FT-991A-Antenna-Tuner-FAQ)** | [**What is and how to use Band Stacking and QMB Memories**](https://youtu.be/uquk5Iktyvc)|
-| [**What is ALC? How to Use and Control it?**](/rfrht/FT-991A/wiki/Explaining-FT-991A-ALC)  | [**What is the RF gain button for? How do I use it?**](/rfrht/FT-991A/wiki/Explaining-FT-991A-RF-Gain) |
+| [**What is ALC? How to Use and Control it?**](rfrht/FT-991A/wiki/Explaining-FT-991A-ALC-and-AGC)  | [**What is the RF gain button for? How do I use it?**](/rfrht/FT-991A/wiki/Explaining-FT-991A-RF-Gain) |
 
 ## Beyond the basics
 | [Configuring FT 991A for native FSK RTTY mode](https://github.com/rfrht/FT-991A/wiki/Configuring-FT-991A-for-native-FSK-RTTY-mode) | [Connecting a Straight Key in FT 991A Rear Port](https://github.com/rfrht/FT-991A/wiki/Connecting-a-Straight-Key-in-FT-991A-Rear-Port) |
