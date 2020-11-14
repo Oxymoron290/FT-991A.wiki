@@ -1,4 +1,5 @@
 # Explaining your transceiver's ALC and AGC
+The ALC and AGC concepts were something that took me some time to understand properly - and how to control them in order to have the best transmission and reception. The lack of information in manuals and sparse Internet information are the ones to blame. I wrote this article aiming to help fellow amateur radio colleagues to properly understand these two very important functionalities of amateur radio transceivers.
 
 ## What is ALC?
 ALC means **Automatic Level Control**. The ALC actuates during transmission only.
