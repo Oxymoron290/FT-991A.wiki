@@ -66,7 +66,7 @@ Yes - and that's the reason you don't have ALC meter in your FM-only or HT trans
 
 AM, FM and CW outputs a constant power - no matter if you are muted or yelling at the microphone. The AM, FM and CW ALC levels are defined in factory alignment, and can't be controlled or influenced by your modulation. If your radio has an ALC meter and is capable of AM / FM / CW (and is properly aligned and with an proper antena), when transmitting full power the radio will display a ALC reading at the end of the "good" ALC range.
 
-Conversely, SSB modes (LSB and USB) does not output *any* power if you key down and say nothing. So, in SSB modes silence equals no power being transmitted. That's why you see your power meter swing happily as you talk on the radio - and this doesn't happens in AM FM or CW - It's all (transmitting) or nothing (receiving).
+Conversely, SSB modes (LSB and USB) does not output *any* power if you key down and say nothing. So, in SSB modes silence equals no power being transmitted. That's why you see your power meter swing happily as you talk on the radio - and this doesn't happens in AM FM or CW - in these modes it's all (transmitting) or nothing (receiving).
 
 Due to this nature of SSB, difference of microphones, operating phone or digital modes etc, you are expected to set your proper ALC levels so the transceiver can yield its best performance for each application.
 
