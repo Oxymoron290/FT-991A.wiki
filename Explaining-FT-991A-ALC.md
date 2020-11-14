@@ -7,31 +7,51 @@ Think of ALC as a regulator. For example, something that automatically bucks a s
 
 Its actuation, thresholds etc are defined on the factory alignment. 
 
-## What's ALC's importance?
-It is _very_ important - especially in SSB (USB, LSB) modes, voice or data. It is intended to keep the input signal gain within a safe threshold, avoiding overdrive, signal clipping or even damage to your equipment's transmit stage.
+## What is the ALC's importance?
+It is _very_ important - especially in SSB (USB, LSB) modes, voice or data. It is intended to keep the input signal gain within a safe threshold, avoiding overdrive, signal clipping or even damage to your equipment's transmit stage - as well keeping non-linearities under reins.
 
 Other than protecting your radio, the ALC meter will provide you a visual cue on how you are driving your equipment so you can adjust your gain settings to an optimal range, given the mode that you are running.
 
 Some equipment takes advantage of the ALC control over the final gain stage and mixes the SWR information with the ALC data, basically injecting the  SWR information into the ALC circuit, and causing the radio to fold-back the transmission power in order to avoid damage.
 
+## How do I interpret my ALC meter?
+Again - the ALC indication is only shown during transmission.
+
+![FT-991A ALC Meter and scale](https://user-images.githubusercontent.com/3044503/99148952-a1a07080-2669-11eb-9183-8acc0e748ef9.jpg)
+
 ## How do I set a good ALC?
 The ALC is not something that you directly _control_ via knobs - but _influence_ instead. And - surprise - there are different ALC requirements for Voice and Data modes. Keep reading.
 
 ### Configuring ALC for Voice
-Due to the nature of the human voice and how we perceive it, it is interesting (and optimized in terms of power) to keep the meter within the ALC range, to the point that your peak modulation reaches the _end_ of scale, but does not exceed it. If it is barely tickling the ALC meter, that means that you have way too few gain, crank up the gain.
+Due to the nature of the human voice and how we perceive it, it is interesting (and optimized in terms of power) to **keep the meter within the ALC range**, to the point that your peak modulation reaches the _end_ of scale, but does not exceed it. If it is barely tickling the ALC meter, that means that you have way too few gain, crank up the gain.
 
 So - configure your microphone gain to the point that **your meter swings all through the ALC range**, not too shy, not exceeding it - that's the optimal ALC setting for your voice communication.
 
 ### Configuring ALC for Data Modes
 Digital modes like FT8, PSK, etc - digital modes have entirely different requirements in terms of ALC.
 
+As explained above, the ALC circuit acts by ducking the 'offending' signal above a threshold - and this is not desirable at all in digital modes. Excessive signal drive causes signal clipping, ringing and will yield an undecipherable signal from your station.
+
+![FT-991A ALC Control - FT8 - way too much ALC](https://user-images.githubusercontent.com/3044503/99148949-9d745300-2669-11eb-8742-97e4d25fb44a.jpg)
+
+**The right ALC level for digital modes** is **slim** (up to a third of ALC scale) **to no** ALC indication in your meter. If you are getting past half the scale, you are way above order.
+
+![FT-991A ALC Control - FT8 - ideal ALC settings](https://user-images.githubusercontent.com/3044503/99148957-a82ee800-2669-11eb-8b70-06ee34429f91.jpg)
+
+#### Why keep ALC low for digital modes?
+
+Simply, because other than the distortion, it is of no use to have more ALC. I'd like to suggest a quick test, so you can see by your own eyes:
+
+1. Transmit your digital tone with half or past half ALC indication
+2. Check the power meter
+3. Now, reduce the gain until you have no to very little ALC indication
+4. Check the power meter again
+
+The power meter indication in both steps `2` and `4` will show the same. With the catch that the signal quality in `4` is better than `2`.
+
 Observe que o teste do ALC é feito com potência máxima, e com um sinal de portadora constante (CW ou RTTY). O resultado esperado é o sinal na beira da faixa do ALC. Por que?
-Esse é o teste do rádio em seu máximo nominal, potência máxima, sinal máximo. Neste ponto o ALC está em sua "beira", pronto à iniciar o ataque do sinal que exceder o ponto atual. Se vier um sinal ainda mais forte (overdrive), o ALC atacará o sinal (exemplo acima do grito em um microfone) e reduzirá o sinal, para evitar excesso de potência na etapa de amplificação.
-Agora pense no radinho palitado, com ALC "de menos": O rádio não atacará de pronto o sinal excessivo, causando distorções, exacerbando as famosas não-linearidades e além de exceder a capacidade nominal dos componentes da etapa de saída.
-Existem ainda alguns rádios que injetam informação de estacionária (SWR) no circuito do ALC, rebaixando a potência do rádio via ALC em caso de estacionária alta. 
+Esse é o teste do rádio em seu máximo nominal, potência máxima, sinal máximo. Neste ponto o ALC está em sua "beira", pronto à iniciar o ataque do sinal que exceder o ponto atual. 
 
-
-## How do I interpret my ALC meter?
 
 
 
