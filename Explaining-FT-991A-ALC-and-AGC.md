@@ -1,9 +1,9 @@
-# Explaining your transceiver's ALC
+# Explaining your transceiver's ALC and AGC
 
 ## What is ALC?
-ALC means "Automatic Level Control". The ALC actuates during transmission only.
+ALC means **Automatic Level Control**. The ALC actuates during transmission only.
 
-Think of ALC as a regulator. For example, something that automatically bucks a strong signal, by reducing the input signal gain/amplification - and keeping the output within a safe maximum threshold (ALC attack). And when this strong signals ceases, the ALC slowly increases the input amplification to allow the output of this weaker signal (ALC release). Usually, ALC is quick to attack, and slow to release. You can notice this behavior in your equipment meter - if you yell "PA!" at the mic, you will see the ALC needle/meter jump quickly and fall slowly. Check this [Maxim's application note](https://pdfserv.maximintegrated.com/en/an/AN3673.pdf) for more details.
+Think of ALC as a regulator. For example, something that automatically ducks a strong signal, by reducing the input signal gain/amplification - and keeping the output within a safe maximum threshold (ALC attack). And when this strong signals ceases, the ALC slowly increases the input amplification to allow the output of this weaker signal (ALC release). Usually, ALC is quick to attack, and slow to release. You can notice this behavior in your equipment meter - if you yell "PA!" at the mic, you will see the ALC needle/meter jump quickly and fall slowly. Check this [Maxim's application note](https://pdfserv.maximintegrated.com/en/an/AN3673.pdf) for more details.
 
 Its actuation, thresholds etc are defined on the factory alignment. 
 
@@ -68,10 +68,29 @@ Conversely, SSB modes (LSB and USB) does not output *any* power if you key down 
 
 Due to this nature of SSB, difference of microphones, operating phone or digital modes etc, you are expected to set your proper ALC levels so the transceiver can yield its best performance.
 
-## Bonus content: ALC's reception brother; AGC
-Já na etapa de RECEPÇÃO, existe o "Irmão" do ALC, o AGC, ou "Controle Automático de Ganho". O AGC atua quando chega um sinal muito forte na etapa de **recepção**, reduzindo o ganho dos amplificadoers de entrada, para um sinal de entrada forte ser recebido confortavelmente. Com o AGC atuando em um sinal forte reduzindo sua amplificação, pode dificultar a recepção de um sinal mais fraco. Pense você conversando em SSB com uma estação fraca em 7.105 e em 7.107.50 chega um sinal muito forte - É bem possível que o sinal de 7.107 vai atacar o AGC do rádio vai atuar e dificultar seu QSO em 7.105. É por isso que existem filtros estreitos opcionais para o rádio, etc. para que você possa 'estreitar' a faixa de recepção de seu rádio, e estes sinais fortes vizinhos não afetarem (tanto) seu QSO.
-O AGC normalmente dá para configurar. Existe o AGC 'Fast' e 'Slow' (rápido/lento).
-Em um QSO de fonia, o AGC lento (slow) é mais agradável. Durante a modulação em SSB, existem momentos em que o sinal é baixo ou simplesmente silêncio. A queda lenta do AGC, vai fazer com que esses momentos de pausa ou sinal baixo fiquem mais silenciosos. Já se o AGC cai rapidamente, nessas pausas/sinal baixo, você vai ouvir mais o chiado de 'banda vazia', o ruído de estática. O AGC rápido é interessante para modos digitais - ou em fonia, em sinais muito fracos, quase ali na linha de ruído.
+# AGC
+At the receiving stage, we have ALC's twin brother: The AGC, or *Automatic Gain Control*.
+
+Pretty much like ALC, AGC ducks a strong signal, keeping the reception in a comfortable level. In a more detailed fashion, the AGC acts (attack) a strong signal at the reception stage, _reducing_ the input amplifier gain, so this strong signal can be comfortably listened. The flip side of this behaviour is that a nearby strong signal can attack the AGC, ducking the gain - and you were trying to copy a weaker signal.
+
+Think of you listening to a weak signal in 7,105 and then suddenly a strong signal pops up in 7,107.50 - that 7,707.5 signal will probably attack your AGC, and swamp your 7,105 signal. That's why high-end equipments have narrow filters, so it can shrink the radio receiving bandwidth and defend from this neighboring signal (hoping it doesn't spew out-of-band artifacts...).
+
+Most equipments provide AGC controls ranging from `Fast` to `Slow`. When to use them?
+
+## Slow AGC
+If you are having that ragchew and receiving the other side with medium to strong signals, you will find that your reception will be more comfortable with a `Slow` AGC. As we talked about, the silence in SSB means no transmitted power. During the small pauses between spoken words, will cause the AGC to recover slowly, making these small pauses more 'silent' instead of a quick AGC recovery, where you will listen to the 'idle band' noise.
+
+So, Voice mode? Comfortable RX signal? Use `Slow` AGC.
+
+## Fast AGC
+Fast AGC is a must during digital modes and challenging reception.
+
+If you are operating Digital Modes, you have static crashes, or you are trying to copy a station with marginal signal - then fast AGC is a must. The fast mode will cause the reception amplifier to raise its gain quickly, returning to noise floor or the interest signal quicker.
+
+Reinforcing: Digital modes? Static crash hampering the reception? Marginal signal? `Fast` AGC.
+
+### A final Pro-tip
+If you want to make a SSB phone contact even more comfortable, with medium to marginal conditions, counteract with RF gain, to the point that the S-Meter stops swinging during the other party transmission.
 
 Hope that helps; 73 de PY2RAF.
 
