@@ -1,22 +1,22 @@
 # Explaining your transceiver's ALC and AGC
-The ALC and AGC concepts were something that took me some time to understand properly - and how to control them in order to have the best transmission and reception. The lack of information in manuals and sparse Internet information are the ones to blame. I wrote this article aiming to help fellow amateur radio colleagues to properly understand these two very important functionalities of amateur radio transceivers.
+The ALC and AGC concepts were something that took me some time to understand properly - and how to control them in order to have the best transmission and reception. The lack of information in manuals and sparse (and sometimes even wrong) Internet information does not helps a lot too. I wrote this article aiming to help fellow amateur radio colleagues to properly understand these two very important functionalities of amateur radio transceivers.
 
 ## What is ALC?
 ALC means **Automatic Level Control**. The ALC actuates during transmission only.
 
-Think of ALC as a regulator. It is a mechanism that automatically ducks a strong signal, by reducing the input signal gain/amplification (ALC attack) - and keeping the signal output within a safe maximum threshold . And when this strong signals ceases, the ALC slowly increases the input amplification (ALC release) to allow the output of this weaker signal . Usually, ALC is quick to attack, and slow to release. You can notice this behavior in your equipment meter - if you yell "PA!" at the mic, you will see the ALC needle/meter jump quickly and fall slowly. Check this [Maxim's application note](https://pdfserv.maximintegrated.com/en/an/AN3673.pdf) for more details.
+Think of ALC as a regulator. It is a circuit that automatically ducks a strong signal, by reducing the input signal gain/amplification (ALC attack) - and keeping the signal output within a safe maximum threshold . And when this strong signals ceases, the ALC slowly increases the input amplification (ALC release) to allow the output of this weaker signal . Usually, ALC is quick to attack, and slow to release. You can notice this behavior in your equipment meter - if you yell "PA!" at the mic while transmitting, you will see the ALC needle/meter jump quickly and fall slowly. Check this [Maxim's application note](https://pdfserv.maximintegrated.com/en/an/AN3673.pdf) for more details.
 
 Its actuation and thresholds are defined on the factory alignment. 
 
 ## What is the ALC's importance?
 ALC is _very_ important - especially in SSB (USB, LSB) modes; voice or data. It is intended to keep the input signal gain within a safe envelope, avoiding overdrive, distortion, signal clipping or even damage to your equipment's transmit stage - as well keeping the PA non-linearities under reins.
 
-Other than protecting your radio, the ALC meter will provide you a visual cue on how you are driving your equipment so you can adjust your gain settings to an optimal range, given the mode that you are running.
+Other than protecting your radio, the ALC meter will provide you a visual cue on how you are driving your equipment so you can adjust your gain settings to an optimal range, given the mode that you are operating.
 
-Some equipment takes advantage of the ALC control over the final gain stage and mixes the SWR signal with the ALC signal, basically injecting the SWR information into the ALC circuit, and causing the radio to fold-back the transmission power in order to avoid damage.
+Some equipment takes advantage of the ALC control over the final gain stage and mixes the SWR signal with the ALC signal, basically injecting the SWR information into the ALC circuit, and causing the radio to fold-back the transmission power in order to avoid damage to your equipment.
 
 ## How do I interpret my ALC meter?
-The ALC indication is only measured during transmission. Select your radio [meter](https://github.com/rfrht/FT991A-PAT/wiki/appendix-ft-991-a-menu-settings#meter) control/button/menu/knob to `ALC`.
+The ALC indication is **only measured during transmission**. Select your radio [meter](https://github.com/rfrht/FT991A-PAT/wiki/appendix-ft-991-a-menu-settings#meter) control/button/menu/knob to `ALC`.
 
 The ALC scale is usually a sub-scale up to almost half the meter. In FT-991A it is a blue bar under the S-Meter scale.
 
@@ -30,7 +30,7 @@ The ALC is not something that you directly _control_ via knobs - but _influence_
 And - surprise - there are different ALC requirements for Voice and Data modes. Keep reading.
 
 ### Configuring ALC for Voice
-Due to the nature of the human voice and how we perceive it, it is interesting (and optimized in terms of power) to **keep the meter within the ALC range**, to the point that your peak modulation reaches the _end_ of the ALC scale - but not exceeding it. If your transmission is barely tickling the ALC meter, that means that you have way too few gain, crank up the gain.
+Due to the nature of the human voice and how we perceive it, it is interesting (and optimized in terms of power) to **keep the meter within the ALC range**, to the point that your peak modulation reaches the _end_ of the ALC scale - but not exceeding it. If your transmission is barely tickling the ALC meter, that means that you are driving way too low signal to your radio; crank up the microphone gain.
 
 Configure your microphone gain to the point that **your meter swings happily through the ALC range** as you speak, not too shy, not exceeding it - that's the optimal ALC setting for your voice communication.
 
@@ -67,9 +67,9 @@ Yes - and that's the reason you don't have ALC meter in your FM-only or HT trans
 
 AM, FM and CW outputs a constant power - no matter if you are muted or yelling at the microphone. The AM, FM and CW ALC levels are defined in factory alignment, and can't be controlled or influenced by your modulation. If your radio has an ALC meter and is capable of AM / FM / CW (and is properly aligned and with an proper antena), when transmitting full power the radio will display a ALC reading at the end of the "good" ALC range.
 
-Conversely, SSB modes (LSB and USB) does not output *any* power if you key down and say nothing. So, in SSB modes silence equals no power being transmitted. That's why you see your power meter swing happily as you talk on the radio - and this doesn't happens in AM FM or CW - in these modes it's all (transmitting) or nothing (receiving).
+Conversely, SSB modes (LSB and USB) does not output *any* power if you key down and say nothing. So, in SSB modes silence equals no power being transmitted. That's why you see your power meter swing happily as you talk on the radio - and this doesn't happens in AM FM or CW, where you will see a constant transmitted power output - in these modes it's all (transmitting) or nothing (receiving).
 
-Due to this nature of SSB, difference of microphones, operating phone or digital modes etc, you are expected to set your proper ALC levels so the transceiver can yield its best performance for each application.
+Due to the SSB modulation characteristic, difference of microphones, operating phone or digital modes etc, you are expected to set your proper ALC levels so the transceiver can yield its best performance for each application.
 
 # AGC
 At the **receiving** stage, we have ALC's twin brother: The AGC, or **Automatic Gain Control**.
