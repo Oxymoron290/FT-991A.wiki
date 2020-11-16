@@ -40,3 +40,7 @@ It is of great help to have a nearby receiver to test the transmitted signal for
 The transmitted 9600 audio is way more detailed, with wider bandwidth. There's a small video demonstrating the audio difference from the standard 1200 bps audio (which happens to be the same bandwidth as our voice) and the 9600 bps. [Click here](https://youtu.be/arpqObzxrCo) to watch.
 
 Hope that helps; 73 de PY2RAF.
+
+![](https://rf3.org:8443/q/wink-9600.png)
+
+## [Back to Home](/rfrht/FT-991A/wiki/)
