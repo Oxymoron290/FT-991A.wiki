@@ -59,3 +59,7 @@ So without further ado:
 12. You are all set!!
 
 Tune to the [proper RTTY frequency in the band](https://www.qsl.net/sv1grb/psk31.htm), hit the MMTTY's CQ2 button and enjoy! 
+
+Hope that helps; 73 de PY2RAF.
+
+## [Back to Home](/rfrht/FT-991A/wiki/)
