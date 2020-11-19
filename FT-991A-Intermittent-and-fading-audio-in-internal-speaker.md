@@ -17,11 +17,11 @@ The culprit can be dust build-up or corrosion in the small switch that exists in
 
 ![schematic-jack-unit](https://user-images.githubusercontent.com/3044503/99597850-61c5ea00-29d7-11eb-91c7-e80940f1e4fc.png)
 
-3. At the Jack Unit, the signal goes to the front `PHONES` jack. If there is *nothing* connected to this jack, the audio signal travels back to the Main Unit, via the **pink line**. NOTICE the **purple square**: The signal back to to the main unit depends on the electrical integrity of the internal switch in the jack.
+3. At the Jack Unit, the incoming signal signal (**purple line**) goes to the front `PHONES` jack. If there is *nothing* connected to this jack, the audio signal travels back to the Main Unit, via the **pink line**. NOTICE the **purple square**: The signal back to to the main unit depends on the electrical integrity of the internal switch in the jack.
 
 ![schematic-main-unit](https://user-images.githubusercontent.com/3044503/99597856-638fad80-29d7-11eb-8ea5-1a1eac919b09.png)
 
-4. Back to main unit again, since you did not have something plugged at the front `PHONES` jack, the audio signal returns the main unit via the **pink SP signal** and goes to the `EXT SPKR` jack, at the rear side. Notice again the **pink square**, pretty much the same as the previous item: The audio being forwarded to the next step depends on this connection integrity. It is this point that usually causes problem.
+4. Back to main unit again, since you did not have something plugged at the front `PHONES` jack, the audio signal returns to the main unit via the **pink SP signal** and goes to the `EXT SPKR` jack, at the rear side. Notice again the **pink square**, pretty much the same as the previous item: The audio being forwarded to the next step depends on this electrical connection integrity. It is this point that usually causes problem.
 
 5. **IF** there's nothing connected to the External Speaker port, then finally the audio is sent to the Internal Speaker, over the **orange line**.
 
