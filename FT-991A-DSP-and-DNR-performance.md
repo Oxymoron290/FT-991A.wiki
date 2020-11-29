@@ -29,4 +29,4 @@ In the below video, there's a demonstration of my FT-991A filters. After 7:55 mi
 | [TMS320C6713B](https://www.ti.com/product/TMS320C6713B) | 1350 | FT-950, FT-2000 |
 | [ADSP-BF531SBST](https://www.analog.com/en/products/adsp-bf531.html) | N/D | FT-450, FT-450D, FT-450AT |
 | [TMS320C6727B](https://www.ti.com/product/TMS320C6727B) | 2100 | FTDX-1200, FTDX-3000, FTDX-5000 |
-| [TMS320C6746](https://www.ti.com/product/TMS320C6746) | 2250 | FT-891, FT-991, FT-991A, FTDX-101D, FTDX-101MP |
+| [TMS320C6746](https://www.ti.com/product/TMS320C6746) | 2250 | FT-891, FT-991, FT-991A, FTDX-101D, FTDX-101MP, FTDX-10 |
