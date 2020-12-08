@@ -122,6 +122,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 | Scope                            | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Built-in RTTY Decoder            | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
 | TX Voice Memory                  | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| Records over-the-air activity    | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
 | Front-end HF Bandpass Filters    | 5  | 5  | 15 | ?? | 5 | 7 |
 | # of independent CAT interfaces  | 2  | 1  | 1  | 1 | 1  | 1 |
 | CAT command set                  | Yaesu Advanced | Yaesu Advanced | Icom CI-V | Icom CI-V | Yaesu Basic | Yaesu Basic |
@@ -130,7 +131,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 | VHF max power output (W)         | 50 | 🔘 | 🔘 | 50 | 50 | 50 |
 | UHF max power output (W)         | 50 | 🔘 | 🔘 | 35 | 20 | 20 |
 | HF Finals                        | RD100HHF1 | RD100HHF1 | RD70HHF1 | RD70HHF1 | 2SC5125 | 2SC5125 |
-| Touch Display                    | Membrane | ❌ | Membrane | Resistive | ❌ | ❌ |
+| Touch Display                    | Membrane | ❌ | Membrane | Membrane | ❌ | ❌ |
 
 ## CLOSING REMARKS
 Don't expect an rich, full, round, heavy, <insert adjective here> sound from its built-in speaker - this is a **compact radio** - don’t forget about it. If you are not operating on-the-go or outdoors, do yourself a favor and attach an external speaker (I love Yamaha NS-AP2600, a few bucks in eBay) to your equipment - Then expect it to sound even better than your $TUBE or $LARGE plenty-of-real-estate-for-speaker transceiver. It definitely can sound great - but give it a good external speaker.
