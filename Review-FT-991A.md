@@ -110,9 +110,29 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
     * No TX power config on memory entries: I would like to be able to configure the TX power on individual memory entries (hint: VX-8 does it)
 
-## CLOSING REMARKS
-Over the course of my fiddling with FT-991A I also found a few firmware bugs - I have documented them in [QRZ Forum](https://forums.qrz.com/index.php?threads/the-ft-991-a-firmware-issue-thread.667550/), hoping Yaesu fixes them in a further release.
+## Some comparison between the nearby competitors
+| Feature                          | FT-991A |  FT-891 | IC-7300 | IC-7100 | FT-857D | FT-897 | 
+| ---                              | :---:   |  :---:  | :---:   | :---:   | :---:   | :---:  |
+| Built-in Antenna Tuner           | ✅ | ❌ | ✅ | ❌ | ❌ | 💲 |
+| Built-in USB Sound               | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Built-in USB CAT                 | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| GPS                              | 💲 | ❌ | ❌ | 💲 | ❌ | ❌ |
+| C4FM                             | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| DSTAR                            | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ |
+| Scope                            | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Built-in RTTY Decoder            | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
+| TX Voice Memory                  | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| Front-end HF Bandpass Filters    | 5  | 5  | 15 | ?? | 5 | 7 |
+| # of independent CAT interfaces  | 2  | 1  | 1  | 1 | 1  | 1 |
+| CAT command set                  | Yaesu Advanced | Yaesu Advanced | Icom CI-V | Icom CI-V | Yaesu Basic | Yaesu Basic |
+| Frequency Stability (PPM)        | 0.5 | 0.5 | 0.5 | 0.5 | 4 | 4 |
+| VHF/UHF                          | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| VHF max power output (W)         | 50 | 🔘 | 🔘 | 50 | 50 | 50 |
+| UHF max power output (W)         | 50 | 🔘 | 🔘 | 35 | 20 | 20 |
+| HF Finals                        | RD100HHF1 | RD100HHF1 | RD70HHF1 | RD70HHF1 | 2SC5125 | 2SC5125 |
+| Touch Display                    | Membrane | ❌ | Membrane | Resistive | ❌ | ❌ |
 
+## CLOSING REMARKS
 Don't expect an rich, full, round, heavy, <insert adjective here> sound from its built-in speaker - this is a **compact radio** - don’t forget about it. If you are not operating on-the-go or outdoors, do yourself a favor and attach an external speaker (I love Yamaha NS-AP2600, a few bucks in eBay) to your equipment - Then expect it to sound even better than your $TUBE or $LARGE plenty-of-real-estate-for-speaker transceiver. It definitely can sound great - but give it a good external speaker.
 
 The fan kicks in on-demand and responds to the equipment’s temperature. It is completely stopped (and silent) if cold enough and ramps up in speed according to the temperature near the finals. I do find the fan a bit noisy to my taste - And I replaced it with a quieter one. Also documented in [this article](https://github.com/rfrht/FT-991A/wiki/FT-991A-Fan-modification/).
