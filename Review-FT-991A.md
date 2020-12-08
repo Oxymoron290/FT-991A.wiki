@@ -114,8 +114,8 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 | Feature                          | FT-991A |  FT-891 | IC-7300 | IC-7100 | FT-857D | FT-897 | 
 | ---                              | :---:   |  :---:  | :---:   | :---:   | :---:   | :---:  |
 | Built-in Antenna Tuner           | ✅ | ❌ | ✅ | ❌ | ❌ | 💲 |
-| Built-in USB Sound               | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Built-in USB CAT                 | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Built-in USB Sound               | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ |
+| Built-in USB CAT                 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
 | GPS                              | 💲 | ❌ | ❌ | 💲 | ❌ | ❌ |
 | C4FM                             | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | DSTAR                            | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ |
