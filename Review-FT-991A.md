@@ -117,7 +117,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 | Built-in RTTY Decoder            | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
 | TX Voice Memory                  | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
 | Records over-the-air activity    | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Front-end HF Bandpass Filters    | 5  | 5  | 15 | ?? | 5 | 7 |
+| [Front-end HF Bandpass Filters](https://forums.qrz.com/index.php?threads/dr-ulrich-rohde-electrically-short-antennas.740851/page-2#post-5709383)    | 5  | 5  | 15 | ?? | 5 | 7 |
 | # of independent CAT interfaces  | 2  | 1  | 1  | 1 | 1  | 1 |
 | CAT command set                  | Yaesu Advanced | Yaesu Advanced | Icom CI-V | Icom CI-V | Yaesu Basic | Yaesu Basic |
 | Frequency Stability (PPM)        | 0.5 | 0.5 | 0.5 | 0.5 | 4 | 4 |
