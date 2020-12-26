@@ -23,7 +23,7 @@ The chassis flip side sports a finned curved heatsink, steering the wind flow in
 
 That ensures a proper equipment cooling.
 
-Other than that, the thermal sensors that controls the fan speed also sends this information to the equipment's CPU - so the CPU can command a RF power foldback if it detects that the radio is outside its safe thermal envelope. Read more in [this link](https://github.com/rfrht/FT-991A/wiki/FT-991A-Fan-modification#fan-control).
+Other than that, the thermal sensors that controls the fan speed also sends this information to the equipment's CPU - so the CPU can command a RF power foldback via Reverse ALC (RALC) if it detects that the radio is outside its safe thermal envelope. Read more in [this link](https://github.com/rfrht/FT-991A/wiki/FT-991A-Fan-modification#fan-control).
 
 So, I think that it boils to keeping your equipment with unobstructed air access, clean air intakes and good air circulation - so the radio can effectively exchange heat with the environment, avoiding overheating.
 
