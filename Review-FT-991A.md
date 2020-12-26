@@ -27,7 +27,7 @@ The IC-7300 was not considered because it lacks VHF/UHF coverage. And I was sort
 And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 ## WHAT I LOVE
-* ZOMG, the USB port. Both CAT and Virtual Sound Card in the same port is just GREAT: It is a breeze for digital modes, or if you want to save bucks and have your computer to equalize your audio instead of buying 3rd party gear to do your sound effects.
+* ZOMG, the USB port. Both CAT and Virtual Sound Card in the same port is just GREAT: It is a breeze for digital modes, or if you want to save bucks and [have your computer to equalize your audio](https://github.com/rfrht/Voicemeeter-FT-991A/) instead of buying 3rd party gear to do your sound effects.
 
 * It is **great** to shrug at those operators that have that awful habit to tune over the active frequency - Just push the “DNF” button and poof - the annoying tuning is gone, for good.
 
@@ -96,9 +96,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 * The touch panel - This is a membrane touch, not the real deal like your cellphone. Silver lining: This will work if you are operating with gloves
 
 ## WHAT I LOATHE
-
-* WHAT THE F THAT VFO B. It is a weird implementation and while in the schematics there's VFO B RX LED, you never enter RX VFO B. It is a weird and very poorly implemented solution; Yaesu could have emulated a VFO B by software and this is just. plain. ugly. badly. thought. and. badly. Implemented.  
-    You could have done it better, developer.
+* WHAT THE F THAT VFO B. It is a weird implementation and surely some ugly project shortcoming - its weird behaviour is properly documented in product documentation. Ensure to read and live well with it.
 
 * Memories:
 
@@ -140,7 +138,7 @@ The User Interface (read: Usability) is not the best or more intuitive one. Take
 
 If you are a button and knobs person, **steer clear from this equipment** - Otherwise it will result in one of those disgruntled rants and reviews - and selling the radio at a loss. Be smart. Make good and well-informed decisions.
 
-Finally - Radio has been moved, transported, abused, opened, hacked, transmitted for long periods - in Full power settings, made great contacts, good friends, memorable QSOs, tried FT8, RTTY, SSB, FM, C4FM, SSTV, FreeDV, from 160m to 70 cm - and still performs without a glitch, like new.
+Finally - Radio has been moved, transported, abused, opened, hacked, transmitted for long periods - in [Full power](https://github.com/rfrht/FT-991A/wiki/Ft-991A-Duty-Cycle) settings, made great contacts, good friends, memorable QSOs, tried FT8, RTTY, SSB, FM, C4FM, SSTV, FreeDV, from 160m to 70 cm - and still performs without a glitch, like new.
 
 Very satisfied with the equipment after busy two years ~~harrassing it~~ of operation. I'm ranking it 5/5 - couldn't be different.
 
