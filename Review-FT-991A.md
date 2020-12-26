@@ -143,3 +143,5 @@ Finally - Radio has been moved, transported, abused, opened, hacked, transmitted
 Very satisfied with the equipment after busy two years ~~harrassing it~~ of operation. I'm ranking it 5/5 - couldn't be different.
 
 73 de PY2RAF.
+
+## [Back to Home](/rfrht/FT-991A/wiki/)
