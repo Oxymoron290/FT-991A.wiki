@@ -2,7 +2,7 @@
 
 This a living and updated version of my original FT-991A review that [I wrote in eHam](https://www.eham.net/reviews/view-product?id=12025) stating my impressions of the equipment.
 
-Last update: Nov 12, 2020
+Last update: Dec 26, 2020
 
 ## CONTEXT
 
@@ -45,9 +45,9 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 ## WHAT I LIKE
 
-* The first time I operated the 991A in HF, it was *refreshing*. The DSP shovels off a good lot of the background QRM, ensuring a very comfortable operation. Some may complaint of waterish/bubblish noise - Those will happen with a low signal-to-noise ratio: Well, _no hay milagro:_ It’s a DSP, not a signal maker. Scored a big one, it is of help and make your reception way less tiring with medium-to-low signals.
+* The first time I operated the 991A in HF, it was *refreshing*. The DSP shovels off a good lot of the background QRM, ensuring a very comfortable operation. Some may complaint of waterish/bubblish noise - Those will happen with a low signal-to-noise ratio (but can be counteracted with a bit less of RF gain): Well, _no hay milagro:_ It’s a DSP, not a signal maker. Scored a big one, it is of help and make your reception way less tiring with medium-to-low signals.
 
-* Very capable DSP: It is the same shipped in the flagship FT-DX101D/MP. Great DNR, Notch filter is awesome, great rejection from nearby stations, NB works fine cleaning my electric fence clicks, autonotch clears almost immediately those pesky tuning stations or birdies. See [this video](https://www.youtube.com/watch?v=lmW0YaEmxj0) that I recorded exploring the 991A DSP functionalities. Fun fact: the 991A DSP [fares even better than the flagship Icom IC-7610](https://youtu.be/_knXvgNWmic?t=1307).
+* [Very capable DSP](https://github.com/rfrht/FT-991A/wiki/FT-991A-DSP-and-DNR-performance): It is the same shipped in the flagship FT-DX101D/MP. Great DNR, Notch filter is awesome, great rejection from nearby stations, NB works fine cleaning my electric fence clicks, autonotch clears almost immediately those pesky tuning stations or birdies. See [this video](https://www.youtube.com/watch?v=lmW0YaEmxj0) that I recorded exploring the 991A DSP functionalities. Fun fact: the 991A DSP [fares even better than the flagship Icom IC-7610](https://youtu.be/_knXvgNWmic?t=1307).
 
 * I use the notch filter a lot, when working in FT-8 and remove that neighboring QRO station - Works GREAT. Just wish they could have provided a second notch too.
 
@@ -69,13 +69,11 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 ## WHAT I MISS
 
-* Dual watch. My tiny VX-8 can do it, puzzled how hard it could be to implement in a large and more powerful radio.
-
-* Configurable Needle display - Hey cmon, it would not be that hard to implement. The bargraph is great, but the being able to select the software-needle meter would be heck of a classy touch. I know you can do it Yaesu, because FTDX-1200 does implement it - and it’s the same processor (and source code).
+* Dual watch. Not possible because of the unified IF frequency for both HF and V/UHF
 
 * A TX timer - It would be a useful feature, especially when using repeaters - So you could monitor for how long have you been on the air and avoid the long TXs and sudden find out that the repeater went TOT and you lost half of your QSO :-P. In the end, [I built mine](https://github.com/rfrht/Yaesu-OLED-TX-Timer).
 
-* No Equalizer, DNR or Voice Recorder in FM mode - The Equalizer, DNR or Voice Recorder works only in SSB/AM/CW. The reason? These are functions provided by the DSP - and the FM signal is diverted from the DSP and treated in a 100%-discrete stage. Simply not possible. Bummer.
+* No Equalizer, DNR or Voice Recorder in FM mode - The Equalizer, DNR or Voice Recorder works only in SSB/AM/CW. The reason? These are functions provided by the DSP - and the FM signal is diverted from the DSP and treated in a 100%-discrete stage. Simply not possible. Bummer. Silver lining: Due to the discrete processing, it is possible to do [9600 bps PSK](https://github.com/rfrht/FT-991A/wiki/Configuring-the-FT-991A-for-9600-bps-FM-packet) with your 991A.
 
 * No VHF/UHF selectable Attenuator or Amplifier
 
@@ -95,9 +93,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 * The power cable - My FT-840 power cable is bonded together as parallel cable. This goddamn 991A power cable is not bonded and it entangles very easily. Cmon Yaesu, you have been CHEAP here. Not nice. Tackled it by adding isolation tape after some spacing and keeps the cables together.
 
-* The touch panel - This is a membrane touch, not the real deal like your cellphone
-
-* The rear antenna connectors - It seems that Yaesu sources the connectors in some other manufacturer, it is definitely not a AMP connector. Mine had quality issues as [it was poorly machined](https://youtu.be/HQ8OQpU2_qg?t=158) and I could not attach my antenna. Had to go to maintenance right away after I got the radio.
+* The touch panel - This is a membrane touch, not the real deal like your cellphone. Silver lining: This will work if you are operating with gloves
 
 ## WHAT I LOATHE
 
@@ -140,12 +136,12 @@ The fan kicks in on-demand and responds to the equipment’s temperature. It is 
 
 There are a few items that could surely have been done better or well thought.
 
-The User Interface (read: Usability) is not the best or more intuitive one. Takes some time to master it. After you get it sorted out in your head, you will be able to have a enjoyable radio experience - But, again, will take _time and tinkering_. **Read the manual**. Explore. Be adventurous. If you FUBAR’ed, do a master reset. And no, it is not your FT-101E or TS-440.
+The User Interface (read: Usability) is not the best or more intuitive one. Takes some time to [master it](https://github.com/rfrht/FT991A-PAT/wiki/appendix-ft-991-a-menu-settings). After you get it sorted out in your head, you will be able to have a enjoyable radio experience - But, again, will take _time and tinkering_. **Read the manual**. Explore. Be adventurous. If you FUBAR’ed, do a master reset. And no, it is not your FT-101E or TS-440.
 
 If you are a button and knobs person, **steer clear from this equipment** - Otherwise it will result in one of those disgruntled rants and reviews - and selling the radio at a loss. Be smart. Make good and well-informed decisions.
 
 Finally - Radio has been moved, transported, abused, opened, hacked, transmitted for long periods - in Full power settings, made great contacts, good friends, memorable QSOs, tried FT8, RTTY, SSB, FM, C4FM, SSTV, FreeDV, from 160m to 70 cm - and still performs without a glitch, like new.
 
-Very satisfied with the equipment after busy year and half ~~harrassing it~~ of operation. I'm ranking it 5/5 - couldn't be different.
+Very satisfied with the equipment after busy two years ~~harrassing it~~ of operation. I'm ranking it 5/5 - couldn't be different.
 
 73 de PY2RAF.
