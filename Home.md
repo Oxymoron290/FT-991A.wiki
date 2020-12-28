@@ -19,6 +19,7 @@ Here's a compilation of a few materials that I have produced - hope it is of hel
 | [**FT-991A PTT and Audio Routing**](https://github.com/rfrht/FT-991A/wiki/FT-991A-Source-Selection-and-PTT-Settings-for-Transmission) | [**FT-991A Fan Modification**](https://github.com/rfrht/FT-991A/wiki/FT-991A-Fan-modification) |
 | [**Configuring FT 991A for Phone DX**](https://github.com/rfrht/FT-991A/wiki/Configuring-FT-991A-for-Phone-DX) | [**Doing 60M FT8 with FT-991A**](https://github.com/rfrht/FT-991A/wiki/How-To-Do-FT8-In-60M-With-FT-991A) |
 | [**Configuring the FT-991A for 9600 bps FM packet**](https://github.com/rfrht/FT-991A/wiki/Configuring-the-FT-991A-for-9600-bps-FM-packet) | [**FT-991A Intermittent and fading audio in internal speaker**](https://github.com/rfrht/FT-991A/wiki/FT-991A-Intermittent-and-fading-audio-in-internal-speaker)  | 
+| [**Configuring the FT-991A and GPredict for ISS and Satellite Tracking**](https://github.com/rfrht/FT-991A/wiki/Configuring-FT-991A-and-GPredict-for-ISS-and-Satellite-Tracking) | |
 
 ## Ramblings
 | [FT-991A Front-End Preselectors (pre-BPF)](https://github.com/rfrht/FT991A-PAT/wiki/appendix-preselector-rx-stage-characteristics) | [FT-991A DSP, filters and noise treatment](https://github.com/rfrht/FT-991A/wiki/Fix-USB-Driver-in-Yaesu-Equipments) |
