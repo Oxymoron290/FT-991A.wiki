@@ -144,4 +144,6 @@ Very satisfied with the equipment after busy two years ~~harrassing it~~ of oper
 
 73 de PY2RAF.
 
+![](https://rf3.org:8443/q/wink-review.png)
+
 ## [Back to Home](/rfrht/FT-991A/wiki/)
