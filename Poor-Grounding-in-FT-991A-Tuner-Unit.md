@@ -102,3 +102,7 @@ Well - it was true. See the pictures for yourself.
 So I would strongly recommend checking your brand new equipment, as well your 991/991A too - seems to be a poor manufacturing/QA/QE issue.
 
 Hope that helps; 73 de PY2RAF.
+
+![](https://rf3.org:8443/q/wink-ground.png)
+
+## [Back to Home](/rfrht/FT-991A/wiki/)
