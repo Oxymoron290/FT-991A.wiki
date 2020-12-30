@@ -98,7 +98,7 @@ To say that it is tricky is the understatement of the year, but I hope this step
 26. Paste the following content in the Notepad:
 ~~~
 start C:\Ham\GPredict\gpredict.exe
-start C:\Ham\GPredict\hamlib\bin\rigctld.exe -v -r \\.\com4 -m 1035 -s 38400 -t 4532 -C "serial_speed=38400,stop_bits=2,rts_state=ON,dtr_state=OFF,serial_handshake=None"`
+start C:\Ham\GPredict\hamlib\bin\rigctld.exe -v -r \\.\com4 -m 1035 -s 38400 -t 4532 -C "serial_speed=38400,stop_bits=2,rts_state=ON,dtr_state=OFF,serial_handshake=None"
 ~~~
 
 27. **Change the COM port** (red arrow) to the COM port number that matches Step 1. Set the **CAT Speed** (Blue Arrows) to the number that matches your radio menu `031 - CAT RATE`.
@@ -133,6 +133,27 @@ start C:\Ham\GPredict\hamlib\bin\rigctld.exe -v -r \\.\com4 -m 1035 -s 38400 -t 
 34. Small hints - For SSTV use the **Mode V Imaging**. For the Voice Transponder/Repeater, use the **Mode V/U FM - Voice Repeater**. And finally, **Mode V/V APRS** for APRS.
 
 ![34-iss-xpndr](https://user-images.githubusercontent.com/3044503/103183187-898a5680-488f-11eb-9af5-1334687ef249.png)
+
+## Pro-Tip
+If you want to configure the radio to properly encode the required tone for the V/U ISS Repeater, use this batchfile to start gpredict:
+
+~~~
+@echo off
+REM ### CONFIGURE YOUR COM PORT HERE
+set COMPORT=COM4
+
+REM ### THE BELOW BAUD RATE MUST MATCH
+REM ### YOUR TRANSCEIVER BAUD RATE!
+mode %COMPORT% BAUD=38400 PARITY=n DATA=8 > NUL
+
+REM Set Freq UP; FM; Tone ENC; Tone 67; A=B; Set Freq DN; FM; Tone OFF
+set CAT=FA145990000;MD0B;CT02;CN00000;AB;FA437800000;MD0B;CT00;
+
+echo| set /p="%CAT%"> %COMPORT%
+
+start C:\Ham\GPredict\gpredict.exe
+start C:\Ham\GPredict\hamlib\bin\rigctld.exe -v -r \\.\com4 -m 1035 -s 38400 -t 4532 -C "serial_speed=38400,stop_bits=2,rts_state=ON,dtr_state=OFF,serial_handshake=None"
+~~~
 
 Enjoy!
 
