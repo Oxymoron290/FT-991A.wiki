@@ -98,7 +98,7 @@ To say that it is tricky is the understatement of the year, but I hope this step
 26. Paste the following content in the Notepad:
 ~~~
 start C:\Ham\GPredict\gpredict.exe
-start C:\Ham\GPredict\hamlib\bin\rigctld.exe -v -r \\.\com4 -m 135 -s 38400 -t 4532 -C "serial_speed=38400,stop_bits=2,rts_state=ON,dtr_state=OFF,serial_handshake=None"`
+start C:\Ham\GPredict\hamlib\bin\rigctld.exe -v -r \\.\com4 -m 1035 -s 38400 -t 4532 -C "serial_speed=38400,stop_bits=2,rts_state=ON,dtr_state=OFF,serial_handshake=None"`
 ~~~
 
 27. **Change the COM port** (red arrow) to the COM port number that matches Step 1. Set the **CAT Speed** (Blue Arrows) to the number that matches your radio menu `031 - CAT RATE`.
