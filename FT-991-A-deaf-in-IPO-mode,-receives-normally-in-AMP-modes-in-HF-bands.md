@@ -122,6 +122,8 @@ That's a **surge protector** rated 35V. Notice the word *surge*. Read: Static di
 
 Rapid discharge. And not continuous signal like a neighboring transmitting station - which will (happily) cause to blow your attenuator resistor.
 
-Hope that helps;
+Hope that helps; 73 de PY2RAF.
 
-- RF.
+![](https://rf3.org:8443/q/wink-frontend.png)
+
+## [Back to Home](/rfrht/FT-991A/wiki/)
