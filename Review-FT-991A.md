@@ -107,6 +107,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 ## Some comparison between the nearby competitors
 | Feature                          | FT-991A |  FT-891 | IC-7300 | IC-7100 | FT-857D | FT-897 | 
 | ---                              | :---:   |  :---:  | :---:   | :---:   | :---:   | :---:  |
+| [Front-end protection](/rfrht/FT-991A/wiki/FT-991-A-deaf-in-IPO-mode,-receives-normally-in-AMP-modes-in-HF-bands#where-is-the-ft-991--ft-991a-protection)             | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
 | Built-in Antenna Tuner           | ✅ | ❌ | ✅ | ❌ | ❌ | 💲 |
 | Built-in USB Sound               | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ |
 | Built-in USB CAT                 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
