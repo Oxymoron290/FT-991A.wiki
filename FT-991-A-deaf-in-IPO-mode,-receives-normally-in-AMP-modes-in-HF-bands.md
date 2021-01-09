@@ -122,6 +122,14 @@ That's a **surge protector** rated 35V. Notice the word *surge*. Read: Static di
 
 Rapid discharge. And not continuous signal like a neighboring transmitting station - which will (happily) cause to blow your attenuator resistor.
 
+# For the Icom fans...
+Your IC7300 has no protections. No GDT, no resistor, and no ESD discharge at all.
+
+# Final word
+I bought the latest FT-991A Technical Supplement (Revision G), and I can see that there are three Main Unit revisions: The original (`lot 1-3`) and two subsequent revisions (`lot 4-13` and `14-current`).
+
+There were small circuitry changes, but none changing the aforementioned resistor. If it was a bug, it surely would have been changed, but it was not- So it is there for the actual rating for a reason.
+
 Hope that helps; 73 de PY2RAF.
 
 ![](https://rf3.org:8443/q/wink-frontend.png)
