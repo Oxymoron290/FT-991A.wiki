@@ -11,7 +11,7 @@ A picture is worth a thousand words.
 
 ![ft8-notch](https://user-images.githubusercontent.com/3044503/81507037-d1447980-92d0-11ea-9ae3-804f86ccea60.png)
 
-On the above screenshot, I had CX4ACH and LW4EAZ (red square) pouring a very strong signal here. How to wipe them out?
+On the above screenshot, I had CX4ACH and LW4EAZ (red arrows) pouring a very strong signal here. How to wipe them out?
 
 At the frequency slider, I identified the center frequency that they were transmitting (around 970 Hz, Orange arrow) - and all I had to do was enable the 991's [NOTCH](/rfrht/FT991A-PAT/wiki/appendix-ft-991-a-menu-settings#notch) Filter to 970 Hz:
 
