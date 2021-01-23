@@ -29,7 +29,7 @@ If it falls in item 4.2, yep.
 Usually, only if your SWR with the Tuner disengaged is higher than 1.5. Otherwise, not really a great idea, because there's a inherent signal loss when the it traverses the ATU - you are unnecessarily wasting some Watts.
 
 # 8. When I transmit, my TUNER indication goes away / my ATU disengages!
-You are probably using WSJT-X. There's a TX setting in WSJT-X that will cause your radio to transmit in *split* mode. While you have engaged the Tuner in VFO A, the VFO B (used to TX in split mode) probably has the Tuner disengaged. Stop transmitting, press the `A/B` button and enable the Tuner.
+You are probably using WSJT-X. There's a TX setting in WSJT-X that will cause your radio to transmit in **split** mode. While you have engaged the Tuner in VFO A, the VFO B (used to TX in split mode) probably has the Tuner disengaged. Stop transmitting, press the `A/B` button and enable the Tuner.
 
 # 9. Any other gotchas?
 1. Yes - develop the habit to check your SWR at the start of your transmission to ensure that you are driving your 991A within its safe operating envelope.
