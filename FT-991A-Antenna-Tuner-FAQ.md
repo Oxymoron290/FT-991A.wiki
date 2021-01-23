@@ -28,7 +28,10 @@ If it falls in item 4.2, yep.
 # 7. Is it good to have the Tuner engaged all the time?
 Usually, only if your SWR with the Tuner disengaged is higher than 1.5. Otherwise, not really a great idea, because there's a inherent signal loss when the it traverses the ATU - you are unnecessarily wasting some Watts.
 
-# 8. Any other gotchas?
+# 8. When I transmit, my TUNER indication goes away / my ATU disengages!
+You are probably using WSJT-X. There's a TX setting in WSJT-X that will cause your radio to transmit in *split* mode. While you have engaged the Tuner in VFO A, the VFO B (used to TX in split mode) probably has the Tuner disengaged. Stop transmitting, press the `A/B` button and enable the Tuner.
+
+# 9. Any other gotchas?
 1. Yes - develop the habit to check your SWR at the start of your transmission to ensure that you are driving your 991A within its safe operating envelope.
 2. The Antenna Tuning setting for a given frequency is memorized, meaning, once you tune it (item 4.1), this setting is saved.
 3. If you change your antenna, at very least you will want to check the SWR level with the new antenna. If it presents a mismatch even with `TUNE` mode engaged, you will have to to re-tune, since the impedance might have (probably have!!!) varied! The tuner does not guess that you have a new antenna; it is working with the previous known/discovered setting (item 4.1)
@@ -36,12 +39,12 @@ Usually, only if your SWR with the Tuner disengaged is higher than 1.5. Otherwis
 6. Good thing is - the radio memorizes the settings. Once you ran the initial discovery, the radio will memorize and recall that setting again, without the need to rescan.
 5. Read your manual pages 63 and 64.
 
-# 9. My ATU discovered the best SWR setting, I have the `TUNE` indication, but I'm presented `HI SWR`!
+# 10. My ATU discovered the best SWR setting, I have the `TUNE` indication, but I'm presented `HI SWR`!
 1. Redo 4.1
 2. If after redoing 4.1 the issue persist, your culprit is a grounding issue in the Tuner board. Check [this article](/rfrht/FT-991A/wiki/Poor-Grounding-in-FT-991A-Tuner-Unit)
 
-# 10. My FT-450 has a button where I push and it outputs a low-power constant-power carrier to use with my external ATU! Does the 991 provides such functionality?
+# 11. My FT-450 has a button where I push and it outputs a low-power constant-power carrier to use with my external ATU! Does the 991 provides such functionality?
 No, there's no such button function in the 991/A even buried into the menus.
 
-# 11. Does my RX signal traverses the Antenna Tuner?
+# 12. Does my RX signal traverses the Antenna Tuner?
 No. The signal only passes through the ATU during Transmission and *if* the ATU is enabled. During RX, the signal is diverted right after the antenna connector to the Main Unit, where it is processed.
