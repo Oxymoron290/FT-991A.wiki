@@ -2,7 +2,7 @@
 
 This a living and updated version of my original FT-991A review that [I wrote in eHam](https://www.eham.net/reviews/view-product?id=12025) stating my impressions of the equipment.
 
-Last update: Dec 26, 2020
+Last update: Jan 26, 2021
 
 ## CONTEXT
 
@@ -28,6 +28,8 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 ## WHAT I LOVE
 * ZOMG, the USB port. Both CAT and Virtual Sound Card in the same port is just GREAT: It is a breeze for digital modes, or if you want to save bucks and [have your computer to equalize your audio](https://github.com/rfrht/Voicemeeter-FT-991A/) instead of buying 3rd party gear to do your sound effects.
+
+* It's a Superheterodyne architecture. I live in a metropolitan area, with a rooftop antenna, rounded and surrounded by a plethora of nearby transmissions - inband and out of band, as well a non-negligible quantity of nearby fellow amateur radio operators. The [Superhet architecture offers *great* defense against these nearby strong signals](https://forums.qrz.com/index.php?threads/dr-ulrich-rohde-electrically-short-antennas.740851/page-2), where these can cause problems in pure SDR architectures;
 
 * It is **great** to shrug at those operators that have that awful habit to tune over the active frequency - Just push the “DNF” button and poof - the annoying tuning is gone, for good.
 
