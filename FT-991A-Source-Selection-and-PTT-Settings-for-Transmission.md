@@ -82,6 +82,6 @@ Yup, the radio is complex. However, it provides plasticity so it can suit your o
 
 Hope that helps - 73s de PY2RAF.
 
-![](https://rf3.org:8443/q/wink-60m.png)
+![](https://rf3.org:8443/q/wink-routing.png)
 
 ## [Back to Home](/rfrht/FT-991A/wiki/)
