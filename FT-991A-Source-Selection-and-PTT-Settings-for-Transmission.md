@@ -3,6 +3,15 @@ This article aims to explain how to properly define the signal source to be tran
 
 The *standard* FT-991A operator definitely will not have any of these concerns that I'm describing here. However, if you are going deviate from the vanilla operation and give a try with USB port or even the analog audio port in RTTY/Data port, keep reading.
 
+# RX
+During reception, the the audio is outputted simultaneously at:
+
+1. Speaker
+2. USB port
+3. DATA/RTTY port.
+
+But this is not the case when transmitting - Keep reading.
+
 # Feeding the FT-991A
 Besides the obvious **front Microphone port**, the 991A can also be fed via the **USB interface card** and also, via the **RTTY/Data port**.
 
@@ -70,4 +79,9 @@ Again, there's a fine mesh allowing you to set the PTT event per mode. Namely:
 
 Yup, the radio is complex. However, it provides plasticity so it can suit your operating needs ensuring an enjoyable experience.
 
-*73 de PY2RAF.*
+
+Hope that helps - 73s de PY2RAF.
+
+![](https://rf3.org:8443/q/wink-60m.png)
+
+## [Back to Home](/rfrht/FT-991A/wiki/)
