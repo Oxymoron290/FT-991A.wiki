@@ -129,6 +129,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 | UHF max power output (W)         | 50 | 🔘 | 🔘 | 35 | 20 | 20 |
 | HF Finals                        | RD100HHF1 | RD100HHF1 | RD70HHF1 | RD70HHF1 | 2SC5125 | 2SC5125 |
 | Touch Display                    | Membrane | ❌ | Membrane | Membrane | ❌ | ❌ |
+| Backlit buttons                  | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |
 | New In Box Warranty (years)      | 3  | 3  | 1  | 1 | EOL  | EOL |
 
 ## CLOSING REMARKS
