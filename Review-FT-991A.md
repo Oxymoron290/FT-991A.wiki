@@ -133,9 +133,13 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 | New In Box Warranty (years)      | 3  | 3  | 1  | 1 | EOL  | EOL |
 
 ## CLOSING REMARKS
-Don't expect an rich, full, round, heavy, <insert adjective here> sound from its built-in speaker - this is a **compact radio** - don’t forget about it. If you are not operating on-the-go or outdoors, do yourself a favor and attach an external speaker (I love Yamaha NS-AP2600, a few bucks in eBay) to your equipment - Then expect it to sound even better than your $TUBE or $LARGE plenty-of-real-estate-for-speaker transceiver. It definitely can sound great - but give it a good external speaker.
+Don't expect an rich, full, round, heavy, <insert snakeoil adjective here> sound from its built-in speaker - this is a **compact radio** - don’t forget about it. If you are not operating on-the-go or outdoors, do yourself a favor and attach an external speaker (I love Yamaha NS-AP2600, a few bucks in eBay) to your equipment - THEN expect it to sound even better than your $TUBE or $LARGE plenty-of-real-estate-for-speaker transceiver. It definitely can sound great - but give it a good external speaker. On the other hand, if you are going outdoors, the radio outputs just the right audio level for signal discrimination when outdoors.
 
-The fan kicks in on-demand and responds to the equipment’s temperature. It is completely stopped (and silent) if cold enough and ramps up in speed according to the temperature near the finals. I do find the fan a bit noisy to my taste - And I replaced it with a quieter one. Also documented in [this article](https://github.com/rfrht/FT-991A/wiki/FT-991A-Fan-modification/).
+Again, this is a **compact** equipment - The FT-991A will provide you great TX/RX performance, antenna coupler, VHF/UHF, great DSP performance (same as the grown-ups FTDX10 and FTDX101) in a **small portable package**, and notice again the *small package*. There's a compromise on it if you haven't noticed - When comparing with the IC-7300, the 991A height is **roughly half the height**. Just no enough real estate for a big display. If the larger display is a must, there are other Yaesu and Icom options.
+
+Moving on, the fan kicks in on-demand and responds to the equipment’s temperature. It is completely stopped (and silent) if cold enough and ramps up in speed according to the temperature near the finals. I do find the fan a bit noisy to my taste - And I replaced it with a quieter one. Also documented in [this article](https://github.com/rfrht/FT-991A/wiki/FT-991A-Fan-modification/).
+
+For some time I moaned/bitched about the lack of Dual Watch capability, just like some VHF/UHF radios does. The thing is, the 991A front-end design has *no* dual-watch. It has a single full-superhet RX chain, and both HF, V and UHF shares the same signal decoding chain. All of them converge to the same 69.450 MHz IF and further decoding, yielding the same sensitivity and quality, irrespective of the band.
 
 There are a few items that could surely have been done better or well thought.
 
