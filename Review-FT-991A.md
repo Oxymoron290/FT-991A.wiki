@@ -130,6 +130,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 | HF Finals                        | RD100HHF1 | RD100HHF1 | RD70HHF1 | RD70HHF1 | 2SC5125 | 2SC5125 |
 | Touch Display                    | Membrane | ❌ | Membrane | Membrane | ❌ | ❌ |
 | Backlit buttons                  | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |
+| Detachable front                 | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ |
 | New In Box Warranty (years)      | 3  | 3  | 1  | 1 | EOL  | EOL |
 
 ## CLOSING REMARKS
