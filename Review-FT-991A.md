@@ -8,7 +8,7 @@ Last update: Mar 02, 2021
 
 I was QRT from 2004-2018.
 
-After this 14 years hiatus, daughter grown up, with more time in my hands and greased relationship with HOA, I decided it was time to make a comeback.
+After this 14 years hiatus, with more time in my hands and greased relationship with HOA, I decided it was time to make a comeback.
 
 So, in Oct 2018 I made a comeback to the radio with full power, brought the FT-840 to the rural QTH and enjoyed (a lot) the HF comeback. However, the FT-840 is… Tiring: while the sturdy and constant FT-840 delivered well what it promised, the operation is definitely not comfortable: CAT and external interfacing with an PC is a hassle, no DSP, no filters; it is tiring a day-long operation with the 840.
 
