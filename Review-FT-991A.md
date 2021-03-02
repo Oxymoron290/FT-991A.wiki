@@ -2,7 +2,7 @@
 
 This a living and updated version of my original FT-991A review that [I wrote in eHam](https://www.eham.net/reviews/view-product?id=12025) stating my impressions of the equipment.
 
-Last update: Feb 14, 2021
+Last update: Mar 02, 2021
 
 ## CONTEXT
 
@@ -107,31 +107,32 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
     * No TX power config on memory entries: I would like to be able to configure the TX power on individual memory entries (hint: VX-8 does it)
 
 ## Some comparison between the nearby competitors
-| Feature                          | FT-991A |  FT-891 | IC-7300 | IC-7100 | FT-857D | FT-897 | 
-| ---                              | :---:   |  :---:  | :---:   | :---:   | :---:   | :---:  |
-| [Front-end protection](/rfrht/FT-991A/wiki/FT-991-A-deaf-in-IPO-mode,-receives-normally-in-AMP-modes-in-HF-bands#where-is-the-ft-991--ft-991a-protection)             | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| Built-in Antenna Tuner           | ✅ | ❌ | ✅ | ❌ | ❌ | 💲 |
-| Built-in USB Sound               | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ |
-| Built-in USB CAT                 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| GPS                              | 💲 | ❌ | ❌ | 💲 | ❌ | ❌ |
-| C4FM                             | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| DSTAR                            | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ |
-| Scope                            | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Built-in RTTY Decoder            | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
-| TX Voice Memory                  | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| Records over-the-air activity    | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
-| [Front-end HF Bandpass Filters](https://forums.qrz.com/index.php?threads/dr-ulrich-rohde-electrically-short-antennas.740851/page-2#post-5709383)    | 5  | 5  | 15 | ?? | 5 | 7 |
-| # of independent CAT interfaces  | 2  | 1  | 1  | 1 | 1  | 1 |
-| CAT command set                  | Yaesu Advanced | Yaesu Advanced | Icom CI-V | Icom CI-V | Yaesu Basic | Yaesu Basic |
-| Frequency Stability (PPM)        | 0.5 | 0.5 | 0.5 | 0.5 | 4 | 4 |
-| VHF/UHF                          | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |
-| VHF max power output (W)         | 50 | 🔘 | 🔘 | 50 | 50 | 50 |
-| UHF max power output (W)         | 50 | 🔘 | 🔘 | 35 | 20 | 20 |
-| HF Finals                        | RD100HHF1 | RD100HHF1 | RD70HHF1 | RD70HHF1 | 2SC5125 | 2SC5125 |
-| Touch Display                    | Membrane | ❌ | Membrane | Membrane | ❌ | ❌ |
-| Backlit buttons                  | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |
-| Detachable front                 | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ |
-| New In Box Warranty (years)      | 3  | 3  | 1  | 1 | EOL  | EOL |
+| Feature                          | FT-991A |  FT-891 | FTDX-10 | IC-7300 | IC-7100 | FT-857D | FT-897 | 
+| ---                              | :---:   |  :---:  | :---:   | :---:   | :---:   | :---:   | :---:  |
+| Architecture                     | Superhet | Superhet | Superhet + SDR (hybrid) | SDR only | Superhet | Superhet | Superhet |
+| [Front-end HF Bandpass Filters](https://forums.qrz.com/index.php?threads/dr-ulrich-rohde-electrically-short-antennas.740851/page-2#post-5709383)    | 5  | 5  | 15 | 15 | ?? | 5 | 7 |
+| [Front-end protection](/rfrht/FT-991A/wiki/FT-991-A-deaf-in-IPO-mode,-receives-normally-in-AMP-modes-in-HF-bands#where-is-the-ft-991--ft-991a-protection)                   | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
+| Built-in Antenna Tuner           | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | 💲 |
+| Built-in USB Sound               | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| Built-in USB CAT                 | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| GPS                              | 💲 | ❌ | ❌ | ❌ | 💲 | ❌ | ❌ |
+| C4FM                             | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| DSTAR                            | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ |
+| Scope                            | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Built-in RTTY Decoder            | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| TX Voice Memory                  | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| Records over-the-air activity    | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| HF Finals                        | 2xRD100HHF1 | 2xRD100HHF1 | 1xRD70HUP2 | 2xRD70HHF1 | 2xRD70HHF1 | 2x2SC5125 | 2x2SC5125 |
+| Frequency Stability (PPM)        | 0.5 | 0.5 | 0.5 | 0.5 | 0.5 | 4 | 4 |
+| VHF/UHF                          | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| VHF max power output (W)         | 50 | 🔘 | 🔘 | 🔘 | 50 | 50 | 50 |
+| UHF max power output (W)         | 50 | 🔘 | 🔘 | 🔘 | 35 | 20 | 20 |
+| # of independent CAT interfaces  | 2  | 1  | 2 | 1  | 1 | 1  | 1 |
+| CAT command set                  | Yaesu Advanced | Yaesu Advanced | Yaesu Advanced | Icom CI-V | Icom CI-V | Yaesu Basic | Yaesu Basic |
+| Touch Display                    | Membrane | ❌ | Membrane | Membrane | Membrane | ❌ | ❌ |
+| Backlit buttons                  | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |
+| Detachable front                 | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |
+| New In Box Warranty (years)      | 3  | 3  | 3 | 1  | 1 | EOL  | EOL |
 
 ## CLOSING REMARKS
 Don't expect an rich, full, round, heavy, <insert snakeoil adjective here> sound from its built-in speaker - this is a **compact radio** - don’t forget about it. If you are not operating on-the-go or outdoors, do yourself a favor and attach an external speaker (I love Yamaha NS-AP2600, a few bucks in eBay) to your equipment - THEN expect it to sound even better than your $TUBE or $LARGE plenty-of-real-estate-for-speaker transceiver. It definitely can sound great - but give it a good external speaker. On the other hand, if you are going outdoors, the radio outputs just the right audio level for signal discrimination when outdoors.
