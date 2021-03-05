@@ -69,6 +69,8 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 * Yaesu Support: I was answered on every question that I sent them. /me tips his hat at Rodger.
 
+* The C4FM functionality: Originally, I was less than impressed, but then I moved temporarily to a different city away from my home QTH and lost touch with my friends, which we talked in simplex FM. Almost all of them have DMR radios, and we just converged to chat and talk to each other in hybrid C4FM + DMR rooms - and that was great to get in touch with my friends. Wouldn't be possible without the C4FM/WiresX functionality. Huge win. By the way, I like a lot this [C4FM / Wires X directory](https://register.ysfreflector.de/). Use the ID number to join the desired room.
+
 ## WHAT I MISS
 
 * Dual watch. Not possible because of the unified IF frequency for both HF and V/UHF
