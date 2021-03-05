@@ -2,7 +2,7 @@
 
 This a living and updated version of my original FT-991A review that [I wrote in eHam](https://www.eham.net/reviews/view-product?id=12025) stating my impressions of the equipment.
 
-Last update: Mar 02, 2021
+Last update: Mar 05, 2021
 
 ## CONTEXT
 
