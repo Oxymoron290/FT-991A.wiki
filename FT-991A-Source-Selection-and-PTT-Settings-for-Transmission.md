@@ -42,7 +42,7 @@ Fortunately, the 991A is smart enough - so it actually makes a good guess on whe
 
 | Transmit event from: | Radio will transmit signal from: |
 | :---: | :---: |
-| PTT / Front port | Front Mic port |
+| Mic PTT / Front Mic port | Front Mic port |
 | CAT | The port (front or rear) defined for your current mode (set in configurations 045, 070, 074 and 106) |
 | MOX | The port (front or rear) defined for your current mode (set in configurations 045, 070, 074 and 106) |
 | RTTY/Data PTT | Rear. Either USB port or RTTY/Data port (set in configurations 048, 072 and 109) |
