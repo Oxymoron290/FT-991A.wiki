@@ -5,7 +5,7 @@ My FT-991A ships a Panasonic `ASFN60371` fan. After checking its [Specifications
 
 Browsing in Digi-Key inventory, I have found a similar size and quieter 27 dB(a) [SunOn fan](https://www.digikey.com/product-detail/en/sunon-fans/MF60251V1-1000U-A99/259-1803-ND/6198741).
 
-By comparing the specs, I found that the SunOn fan has a bit more of air flow (23.5 CFM vs 21.8 in Panasonic). Another advantage; while the Panasonic is a ball-bearing fan rated 1.92W, the SunOn features a proprietary magnetic-levitation bearing, and is rated 900 mW, a bit less than half the power. Well, not that massive savings in terms of total power budget, but still an advantage. So, more airflow, less power consumption.
+By comparing the specs, I found that the SunOn fan has a bit more of air flow (23.5 CFM vs 21.8 in Panasonic). Another advantage; while the Panasonic is a ball-bearing fan rated 1.92W, the SunOn features a proprietary magnetic-levitation bearing, and is rated 900 mW, a bit less than half the power. Well, not that massive savings in terms of total power budget, but still an advantage. So, more airflow, less power consumption, less noise.
 
 # Fan Control
 By reading the FT-991A schematic:
@@ -18,7 +18,7 @@ By reading the FT-991A schematic:
 
 The fan is a two-lead powered and has no tach (speed sensor) feedback.
 
-[![FT-991A Fan Control Schematic](https://user-images.githubusercontent.com/3044503/88229122-9783dd80-cc46-11ea-8bfe-f145273483e4.png)](https://user-images.githubusercontent.com/3044503/88229122-9783dd80-cc46-11ea-8bfe-f145273483e4.png)
+[![Heavily redacted FT-991A Fan Control Schematic](https://user-images.githubusercontent.com/3044503/88229122-9783dd80-cc46-11ea-8bfe-f145273483e4.png)](https://user-images.githubusercontent.com/3044503/88229122-9783dd80-cc46-11ea-8bfe-f145273483e4.png)
 
 *FT-991A Fan Control Schematic. Click to enlarge.*
 
