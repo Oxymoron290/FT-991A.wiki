@@ -20,7 +20,7 @@ The fan is a two-lead powered and has no tach (speed sensor) feedback.
 
 [![Heavily redacted FT-991A Fan Control Schematic](https://user-images.githubusercontent.com/3044503/88229122-9783dd80-cc46-11ea-8bfe-f145273483e4.png)](https://user-images.githubusercontent.com/3044503/88229122-9783dd80-cc46-11ea-8bfe-f145273483e4.png)
 
-*FT-991A Fan Control Schematic. Click to enlarge.*
+*Heavily redacted FT-991A Fan Control Schematic. Click to enlarge.*
 
 # Replacing
 The replacement is super straightforward.
@@ -42,13 +42,15 @@ One interesting finding is that I perceived that the original Panasonic fan has 
 The step 1 fan rotation noise almost compares to the Panasonic. But as the radio gets hotter, the new fan is definitely more comfortable, especially by the lack of the wailing.
 The ramp-up ramp-down profiles are practically the same - didn't find any noticeable difference.
 
-## Jul 2020 update
-A year later, radio is doing great, withstanding the Brazilian summer, 4 minute full-power 100W SSTV TX, RTTY, FT8 in full power in both V/HF bands and doing great. No degradation or whatsoever in fan (or radio) so far.
+## Oct 2021 update
+More than two years later, radio is doing great, withstanding the Brazilian summer, 4 minute full-power 100W SSTV TX, RTTY, FT8 in full power in both V/HF bands and doing great. No degradation or whatsoever in fan (or radio) so far.
+
+I found that it was starting to develop a wailing tone - but it was dust build-up in the fan blades. Remove the fan, give a good clean with a soft brush and enjoy a quieter operation again.
 
 # What about Noctua fans?
-Noctua is a reputed company known for its silent fans. They sell a fan that fits the same factory size (60x60x25), in its [NF-A6X25-FLX](https://noctua.at/en/nf-a6x25-flx/specification) product. However, it is a no-no for the FT-991/A. Keep reading.
+Noctua is a reputed company known for its silent fans. They sell a fan that fits the same factory size (60x60x25), in its [NF-A6X25-FLX](https://noctua.at/en/nf-a6x25-flx/specification) product. **However, it is a no-no for the FT-991/A**. Keep reading.
 
-The original Panasonic blows 21.8 CFM, while the Noctua fan is rated 29,2 m³/h - which results in 17.18 CFM, which is way below the original fan. I find that extremely concerning and is a blocker - and I do not recommend anyone using the Noctua fan in your 991s.
+The original Panasonic blows 21.8 CFM, while the Noctua fan is rated 29,2 m³/h - which results in 17.18 CFM, which is way below the original fan. I find that extremely concerning and is a blocker - and **I do not recommend anyone using the Noctua fan in your 991s**.
 
 Hope that helps; 73 de PY2RAF.
 
