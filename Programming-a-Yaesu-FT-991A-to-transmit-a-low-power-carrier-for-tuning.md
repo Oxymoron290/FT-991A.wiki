@@ -7,6 +7,9 @@ Enter the radio configuration menu and change the clause `141 - TUNER SELECT` fr
 
 To invoke the Carrier **press and hold** the mic's PTT and also push either `UP` or `DWN` buttons in PTT - while holding the PTT. To end the tune sequence, release the PTT.
 
+## WARNING
+**By using the ATAS mode, the transceiver will output actual DC voltage to the antenna line - which is used to move the ATAS motor during the tune phase. If you have short-circuited antennas, you might risk damaging the ATAS control circuit in HF Unit thanks to the short.**
+
 # Using TX REQ
 Get a Stereo mini phone plug. You will be using the GND and the middle tip. Wire it to some kind of switch, pushbutton, whatever suits you better.
 
