@@ -48,7 +48,7 @@ More than two years later, radio is doing great, withstanding the Brazilian summ
 I found that it was starting to develop a wailing tone - but it was dust build-up in the fan blades. Remove the fan, give a good clean with a soft brush and enjoy a quieter operation again.
 
 # Properly selecting a fan
-Selecting a fan by solely relying its advertised airflow is plain bad practice. <YOUR NAME, callsign> brought to my attention that one should pay special attention to fan performance curves, because the fan will put some effort sucking the air through the vents, circulating through the radio and finally exhausting it - and not all fans behave the same when under load.
+Selecting a fan by solely relying its advertised airflow is plain bad practice. [Jim W8NRX](https://www.qrz.com/db/W8NRX) brought to my attention that one should pay special attention to fan performance curves, because the fan will put some effort sucking the air through the vents, circulating through the radio and finally exhausting it - and not all fans behave the same when under load.
 
 For the uninitiated, Static Pressure roughly translates to the effort that the fan puts to suck the air: The higher the static pressure, the more difficult to suck the air.
 
