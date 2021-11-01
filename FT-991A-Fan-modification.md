@@ -8,10 +8,10 @@ Browsing in Digi-Key inventory, I have found a similar size and quieter 27 dB(a)
 By comparing the specs, I found that the SunOn fan has a bit more of air flow (23.5 CFM vs 21.8 in Panasonic). Another advantage; while the Panasonic is a ball-bearing fan rated 1.92W, the SunOn features a proprietary magnetic-levitation bearing, and is rated 900 mW, a bit less than half the power. Well, not that massive savings in terms of total power budget, but still an advantage. So, more airflow, less power consumption, less noise.
 
 # Fan Control
-By reading the FT-991A schematic:
+The FT-991A features an completely analog fan control, reacting in realtime to temperature conditions. By reading the FT-991A schematic:
 
-1. Temperature is measured in both V/U and HF boards by a LM20 sensor, providing `THVU` and `THHF` signals respectively.
-2. Q4030 (a SPDT switch) selects either `THVU` or `THHF` signals, selected by the Main Unit `HFB` signal.
+1. The Temperature is measured in both **V/U** and **HF** boards by a LM20 sensor, providing `THVU` and `THHF` signals respectively.
+2. Q4030 (a SPDT switch) selects either `THVU` or `THHF` signals, selected by the Main Unit `HFB` signal, based on the frequency that the transceiver is operating at the moment.
 3. Q4030 COM signal feeds Q4032 LM2902 OpAmp with the `TH` signal (which also goes to the CPU), bias a few more transistors and finally delivers the power to the fan.
 
 **Important**: There's no *ground lead*!! Both leads are controlled by the OpAmps.
