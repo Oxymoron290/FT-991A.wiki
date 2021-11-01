@@ -47,10 +47,33 @@ More than two years later, radio is doing great, withstanding the Brazilian summ
 
 I found that it was starting to develop a wailing tone - but it was dust build-up in the fan blades. Remove the fan, give a good clean with a soft brush and enjoy a quieter operation again.
 
+# Properly selecting a fan
+Selecting a fan by solely relying its advertised airflow is plain bad practice. <YOUR NAME, callsign> brought to my attention that one should pay special attention to fan performance curves, because the fan will put some effort sucking the air through the vents, circulating through the radio and finally exhausting it - and not all fans behave the same when under load.
+
+For the uninitiated, Static Pressure roughly translates to the effort that the fan puts to suck the air: The higher the static pressure, the more difficult to suck the air.
+
+Considering the [Panasonic fan datasheet](https://www3.panasonic.biz/ac/cdn/e/fasys/component/fan_motor/catalog/fans_dc60_1b263-1e.pdf) Static Pressure x Airflow curves:
+![Panasonic fan Pressure vs Airflow curves](https://user-images.githubusercontent.com/3044503/139742232-056dd52c-76e8-4309-9a98-b821fcf6f5b1.png)
+
+*Panasonic fan Static Pressure vs Airflow curves*
+
+Now, from the [SunOn fan datasheet](https://www.sunon.com/eu/MANAGE/Docs/WEBCONT/Files/1236/Sunon%20DC%20Brushless%20Fan%20&%20Blower_(240-E).pdf):
+![SunOn fan Pressure vs Airflow curves](https://user-images.githubusercontent.com/3044503/139740316-56a8df34-0194-404d-9318-f264568771cf.png)
+
+*SunOn fan Static Pressure vs Airflow curves*
+
+The selected SunOn fan for this project follows the curve number 2.
+
+When comparing the curves, we can see that the SunOn curve number two outperforms in every aspect the Low and Middle curves of the Panasonic airflow curve - while Panasonic outperforms SunOn on its Standard (the top curve) while in high static pressures (high static pressure: congested environments, difficult to suck the air), while SunOn delivers a lot more air under lower static pressure.
+
+It might be possible to infer that the SunOn will be on par with Panasonic fan performance when under heavy load, and exceedingly providing more airflow when the fan runs in lower speeds.
+
 # What about Noctua fans?
 Noctua is a reputed company known for its silent fans. They sell a fan that fits the same factory size (60x60x25), in its [NF-A6X25-FLX](https://noctua.at/en/nf-a6x25-flx/specification) product. **However, it is a no-no for the FT-991/A**. Keep reading.
 
-The original Panasonic blows 21.8 CFM, while the Noctua fan is rated 29,2 m³/h - which results in 17.18 CFM, which is way below the original fan. I find that extremely concerning and is a blocker - and **I do not recommend anyone using the Noctua fan in your 991s**.
+The original Panasonic blows 21.8 CFM, while the Noctua fan is rated 29,2 m³/h - which results in 17.18 CFM, which is way below the original fan. And finally, Noctua doesn't disclose airflow curves for their product.
+
+I find these extremely concerning and is a blocker - and **I do not recommend anyone using the Noctua fan in your 991s**.
 
 Hope that helps; 73 de PY2RAF.
 
