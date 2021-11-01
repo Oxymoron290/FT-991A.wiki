@@ -5,7 +5,7 @@ There are two possible ways to make this work. One, involves the ATAS tune funct
 # The ATAS way
 Enter the radio configuration menu and change the clause `141 - TUNER SELECT` from `INTERNAL` to `ATAS`.
 
-To invoke the Carrier *press and hold* the mic's PTT and also push either `UP` or `DWN` buttons in PTT - while holding the PTT. To end the tune sequence, release the PTT.
+To invoke the Carrier **press and hold** the mic's PTT and also push either `UP` or `DWN` buttons in PTT - while holding the PTT. To end the tune sequence, release the PTT.
 
 # Using TX REQ
 Get a Stereo mini phone plug. You will be using the GND and the middle tip. Wire it to some kind of switch, pushbutton, whatever suits you better.
