@@ -58,6 +58,7 @@ Considering the [Panasonic fan datasheet](https://www3.panasonic.biz/ac/cdn/e/fa
 *Panasonic fan Static Pressure vs Airflow curves*
 
 Now, from the [SunOn fan datasheet](https://www.sunon.com/eu/MANAGE/Docs/WEBCONT/Files/1236/Sunon%20DC%20Brushless%20Fan%20&%20Blower_(240-E).pdf):
+
 ![SunOn fan Pressure vs Airflow curves](https://user-images.githubusercontent.com/3044503/139740316-56a8df34-0194-404d-9318-f264568771cf.png)
 
 *SunOn fan Static Pressure vs Airflow curves*
