@@ -18,4 +18,4 @@ If you will be using an external tuner, that means that you won't be using the r
 After everything in place, all you will have to do is push the button/switch etc that you have set to trigger the tune carrier. The transceiver will output a 10W CW tone at the tuned frequency. It will also work in VHF and UHF too.
 
 # Acknowledgment
-Thanks for Norm WA4ZXV for tickling my brain.
+Thanks for Norm WA4ZXV for [tickling my brain](https://groups.io/g/FT-991A/topic/tx_req_connection_on_ft991a/86640164).
