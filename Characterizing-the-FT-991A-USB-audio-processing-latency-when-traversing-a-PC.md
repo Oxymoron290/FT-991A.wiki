@@ -12,7 +12,9 @@ During the Transmit (TX) test, the PC was connected to the Channel 1, while the 
 
 *Device Under Test*
 
-The PC is a Lenovo W541, running Windows 7. Two tests were conducted. The first one, using the PC's standard audio processing chain, by **bridging** the radio's AF output to the PC speaker, and a second one using [VoiceMeeter Banana mixing and controlling the audio output](https://github.com/rfrht/Voicemeeter-FT-991A/wiki).
+The PC is a Lenovo W541, running Windows 7. Two tests were conducted for the reception test: the first one, using the PC's standard audio processing chain, by **bridging** the radio's AF output to the PC speaker, and a second one using [VoiceMeeter Banana mixing and controlling the audio output](https://github.com/rfrht/Voicemeeter-FT-991A/wiki).
+
+A single test case (only using VoiceMeeter) was performed during the Transmission test.
 
 # Results
 ## Reception
