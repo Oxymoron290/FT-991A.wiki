@@ -26,6 +26,7 @@ Here's a compilation of a few materials that I have produced - hope it is of hel
 | :---: | :---: |
 | **[My FT-991A review and impressions](https://github.com/rfrht/FT-991A/wiki/Review-FT-991A)** | **[What's the use of the "Standard" COM port?](https://github.com/rfrht/FT-991A/wiki/The-Standard-COM-Port---what-is-that-and-its-use)** |
 | [**Deafened FT991/A after exposed to nearby QRO transmitting station**](https://github.com/rfrht/FT-991A/wiki/FT-991-A-deaf-in-IPO-mode,-receives-normally-in-AMP-modes-in-HF-bands) |[**FT-991A Duty Cycle**](https://github.com/rfrht/FT-991A/wiki/Ft-991A-Duty-Cycle) |
+| [**Characterizing the FT 991A USB audio processing latency when traversing a PC**](https://github.com/rfrht/FT-991A/wiki/Characterizing-the-FT-991A-USB-audio-processing-latency-when-traversing-a-PC) | |
 
 ## Videos
 | [What is and how to use Band Stacking and QMB Memories](https://youtu.be/uquk5Iktyvc) | [Sharing FT-991A COM port using VSPE](https://www.youtube.com/watch?v=RKV0xAf95Q4) |
