@@ -27,3 +27,9 @@ After everything in place, all you will have to do is push the button/switch etc
 
 # Acknowledgments
 Thanks for Norm WA4ZXV for [tickling my brain](https://groups.io/g/FT-991A/topic/tx_req_connection_on_ft991a/86640164).
+
+Hope that helps - 73s de PY2RAF.
+
+![](https://rf3.org:8443/q/wink-tx-tune.png)
+
+## [Back to Home](/rfrht/FT-991A/wiki/)
