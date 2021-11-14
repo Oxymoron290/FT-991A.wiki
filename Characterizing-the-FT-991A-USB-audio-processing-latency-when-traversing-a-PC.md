@@ -27,7 +27,7 @@ Interestingly, when using VoiceMeeter Banana, I got a slight (~ -10%) improvemen
 The delay is slightly noticeable by human ear, and less than noteworthy for current digital modes.
 
 # Appendix - AF out Block Diagram
-This is the *heavily redacted* AF out block diagram.
+This is the *heavily redacted* FT-991A AF out block diagram.
 
 ![FT-991A AF Out Block Diagram](https://user-images.githubusercontent.com/3044503/141685023-8ee0a9ab-3152-444b-8e9d-8f115c73a723.png)
 
