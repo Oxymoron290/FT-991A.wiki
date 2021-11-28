@@ -117,6 +117,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 | Built-in Antenna Tuner           | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ |
 | Built-in USB Sound               | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
 | Built-in USB CAT                 | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Built-in USB Keyer               | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | GPS                              | 💲 | ❌ | ❌ | ❌ | 💲 | ❌ |
 | C4FM                             | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | DSTAR                            | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ |
