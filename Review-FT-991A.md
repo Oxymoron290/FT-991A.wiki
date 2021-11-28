@@ -2,7 +2,7 @@
 
 This a living and updated version of my original FT-991A review that [I wrote in eHam](https://www.eham.net/reviews/view-product?id=12025) stating my impressions of the equipment.
 
-Last update: Mar 05, 2021
+Last update: Nov 28, 2021
 
 ## CONTEXT
 
@@ -44,6 +44,8 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 * Backlit buttons - A breeze to operate in dark rooms / night operation.
 
 * **Two** independent CAT ports - One in the USB port, other in the DB-9 RS-232 port, completely independent so you can avoid the Virtual Serial Splitter Port.There’s an third port (the “Standard” COM USB port) that is also independent and is exclusive for PTT control using DTR/RTS signal. [More information here](https://github.com/rfrht/FT-991A/wiki/Two-CAT-ports-in-FT-991A).
+
+* Speaking of which, when wetting my toes into DXing, I found the keyer operation to be very useful, especially in CW contests. I found that if you want to integrate your IC-7300 or TS-590 keying with your favourite Contest software, you will need an external keyer, so it can interface the PC with the Accessory port, which will encode the CW sequences/macros. Guess what: The FT-991A provides an exclusive USB keying port, without messing with the CAT functions: Just use the Standard USB Port for keying, as per the above link, configure your Contest software - and enjoy, without extra mess, cables or devices on your desk.
 
 ## WHAT I LIKE
 
