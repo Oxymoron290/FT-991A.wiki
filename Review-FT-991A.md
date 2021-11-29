@@ -47,7 +47,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 * There's an third port (the “Standard” COM USB port), which is also independent and is exclusive for PTT/CW control using DTR/RTS signal. [More information here](https://github.com/rfrht/FT-991A/wiki/Two-CAT-ports-in-FT-991A).
 
-* Speaking of which, when wetting my toes into DXing, I found the keyer operation to be very useful, especially in CW contests. I found that if you want to integrate your IC-7300 or TS-590 keying with your favourite Contest software, you will need an external keyer, so it can interface the PC with the Accessory port, which will encode the CW sequences/macros. Guess what: The FT-991A provides an exclusive USB keying port, without messing with the CAT functions: Just use the Standard USB Port for keying, as per the above link, configure your Contest software - and enjoy, without extra mess, cables or devices on your desk.
+* Speaking of which, when wetting my toes into contesting, I found the keyer operation to be very useful, especially in CW contests. I found that if you want to integrate your IC-7300 or TS-590 keying with your favourite Contest software, you will need an external keyer, so it can interface the PC with the Accessory port, which will encode the CW sequences/macros. Guess what: The FT-991A provides an exclusive USB keying port, without messing with the CAT functions: Just use the Standard USB Port for keying, as per the above link, configure your Contest software - and enjoy, without extra mess, cables or devices on your desk.
 
 ## WHAT I LIKE
 
