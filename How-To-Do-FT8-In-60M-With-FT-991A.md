@@ -31,7 +31,8 @@ Since the radio is expecting the audio to come from the front port, we will now 
 6. Stop the scope mode and push **F/M-List** to show the radio menus
 7. Scroll the menus until you find the **MCH** button. Push it.
 8. Using the **MULTI** knob, scroll the memories until you get to the `5MHz03` memory.
-9. Happy FT8ing!!!
+9. If you can not get to the `5MHz<xx>` memory mode - Ensure that your config clause **034 MEM GROUP** is set to `DISABLE`.
+10. Happy FT8ing!!!
 
 **AFTER** you have done your FT8 session, revert the configuration clauses to its defaults, in order to be able to talk SSB again using the front mic port:
 
