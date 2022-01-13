@@ -24,7 +24,7 @@ So without further ado:
 
 ## Configuration
 
-1. First thing, identify what's your Standard COM port (not the Enhanced!!!!!). Open the Windows' Device Manager. In the below example, it is COM5. Write it down.
+1. First thing, identify what's your **Standard COM port** (not the Enhanced!!!!!). Open the Windows' Device Manager. In the below example, it is `COM5`. Write it down.
 
 ![](https://rf3.org:8443/q/imagens/rtty/rtty-1-standard-com.png)
 
@@ -50,7 +50,7 @@ So without further ado:
 
 ![](https://rf3.org:8443/q/imagens/rtty/rtty-6-extfsk.png)
 
-8. In **Port**, select the COM port that you found in Step #1. In FSK Output, select DTR. In PTT Output, select RTS. Click the trace next to the OK status to minimize.
+8. In **Port**, select the COM port that you found in Step #1. In **FSK Output**, select `DTR`. In **PTT Output**, select `RTS`. Click the trace next to the OK status to minimize.
 
 ![](https://rf3.org:8443/q/imagens/rtty/rtty-7-extfsk-setup.png)
 
