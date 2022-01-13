@@ -1,7 +1,11 @@
 # [How to] Configuring your FT-991/A for Native (FSK) RTTY mode.
 
 ## Introduction
-This is a step by step setup guide to setup the native RTTY encode mode of the 991/A, using `RTTY-LSB` mode instead of the `Data-LSB`, which we commonly use in other modes (like FT-8). In this example we will be setting up the FT-991A in FSK mode, using the USB port and MMTTY as the RTTY software.
+This is a step by step setup guide to setup the native RTTY encode mode of the 991/A, using `RTTY-LSB` mode instead of the `Data-LSB`, which we commonly use in other modes.
+
+**Note**: In RTTY mode, it is usual to have it done in **LSB** mode, *irrespective of the band* - as in FT8 the **USB** mode is chosen, irrespective of the band.
+
+In this example we will be setting up the FT-991A in FSK mode, using the USB port and MMTTY as the RTTY software.
 
 In FT-991/A, the `RTTY-LSB` mode provides a convenient way to encode RTTY - it outputs a constant carrier (like in CW) and have the carrier shifted to encode the RTTY in the presence of a serial port signal. We usually provide the radio the encoded/modulated/ready signal to be transmitted, but it also requires proper audio level driving, ALC, distortion control and other hassles. In RTTY native mode, you don't have to worry about it - all you need is the serial signal  (or the SHIFT pin on the rear port) to 'tickle' the carrier - so the radio can actually 'modulate' the RTTY signal. For correctness, shift the signal; this is why it it is named FSK mode.
 
