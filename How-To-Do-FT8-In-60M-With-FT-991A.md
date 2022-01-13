@@ -10,13 +10,13 @@ The 60 meter band is channelized, and your 991/A comes with preprogrammed memori
 
 The FT8-suitable channel is the `5MHz03` memory.
 
-*If you can not get to the `5MHz<xx>` memory mode - Ensure that your config clause 034 **MEM GROUP** is set to `DISABLE`.*
+*If you can not get to the `5MHz<xx>` memory mode - Ensure that your config clause **034 MEM GROUP** is set to `DISABLE`.*
 
 The problem is; your 991/A does not allow for *any* modification or change for this memory (due to regulatory requirements), and that includes the **Mode** too. Usually, the FT8 mode is done in `DATA-USB` mode and after tuning to this memory, the radio refuses to change the mode to `DATA-USB`.
 
 And in `USB` mode the radio enters TX mode but does not transmit - no signal is outputted. Why so?
 
-That's because of the [PTT Selection algorithm](FT-991A-Source-Selection-and-PTT-Settings-for-Transmission) of the radio. In `USB` mode, a CAT command for TX will cause the radio to expect the signal to be transmitted to come from the **front mic port**.
+That's because of the [Tx Audio Source Selection algorithm](FT-991A-Source-Selection-and-PTT-Settings-for-Transmission) of the radio. In `USB` mode, a CAT command for TX will cause the radio to expect the signal to be transmitted to come from the **front mic port**.
 
 How to overcome it?
 
