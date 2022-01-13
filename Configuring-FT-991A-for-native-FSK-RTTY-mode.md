@@ -7,13 +7,13 @@ This is a step by step setup guide to setup the native RTTY encode mode of the 9
 
 In this example we will be setting up the FT-991A in FSK mode, using the USB port and MMTTY as the RTTY software.
 
-In FT-991/A, the `RTTY-LSB` mode provides a convenient way to encode RTTY - it outputs a constant carrier (like in CW) and have the carrier shifted to encode the RTTY in the presence of a serial port signal. We usually provide the radio the encoded/modulated/ready signal to be transmitted, but it also requires proper audio level driving, ALC, distortion control and other hassles. In RTTY native mode, you don't have to worry about it - all you need is the serial signal  (or the SHIFT pin on the rear port) to 'tickle' the carrier - so the radio can actually 'modulate' the RTTY signal. For correctness, shift the signal; this is why it it is named FSK mode.
+In FT-991/A, the `RTTY-LSB` mode provides a convenient way to encode RTTY - it outputs a constant carrier (like in CW) and have the carrier shifted to encode the RTTY in the presence of a serial port signal. We usually provide the radio the encoded/modulated/ready signal to be transmitted via the sound card - but this also requires proper audio level driving, ALC, distortion control and other hassles. In RTTY native mode, you don't have to worry about it - all you need is the serial port signal (or the SHIFT pin on the rear port) to 'tickle' the carrier - so the radio can actually 'modulate' the RTTY signal. For correctness, shift the signal; this is why it it is named FSK mode.
 
 I choose to use the RTTY native (FSK) mode due mainly to not having to take care of the audio control/loudness feed to keep ALC in reins - this is all taken care by the radio itself.
 
 AA5AU gives an [great explanation describing AFSK and FSK advantages and pitfalls](https://www.aa5au.com/rtty/getting-started-on-rtty/introduction/).
 An tl;dr by me describing AFSK and FSK is:
-* AFSK - You feed the audio to your computer, modulated and ready to be transmitted;
+* AFSK - You feed the audio generated on the computer to your radio, modulated and ready to be transmitted (like done in FT8);
 * FSK - You "tickle" the Shift/Serial pin and then the radio will modulate it.
 
 FSK advantages, by AA5AU verbatim: *I prefer FSK because it’s straight on/off keying into the FSK input of my radio. I don’t have to worry about the audio level or whether I forgot to turn the speech processor off. I can then use the FSK mode on my radio along with the narrow 250 and 500 hz filters. When I switch from SSB to RTTY, I only have to change the mode on my radio.*
