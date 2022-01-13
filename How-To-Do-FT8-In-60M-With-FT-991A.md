@@ -1,4 +1,4 @@
-# Doing FT-8 with FT-991/A
+# Doing FT-8 in 60m band with the FT-991/A
 I've seen a lot of complaints in public forums, even with some posters claiming that the FT-991/A can't do FT8 in 60M, which is... Fallacious, to stay polite. 
 
 Other posters suggests the unrestricted TX mod in HF band (argh), but *that's not the right thing to do*.
@@ -10,7 +10,9 @@ The 60 meter band is channelized, and your 991/A comes with preprogrammed memori
 
 The FT8-suitable channel is the `5MHz03` memory.
 
-The problem is; your 991/A does not allow for *any* modification or change for this memory, and that includes the **Mode** too. Usually, the FT8 mode is done in `DATA-USB` mode and after tuning to this memory, the radio refuses to change the mode to `DATA-USB`.
+*If you can not get to the `5MHz<xx>` memory mode - Ensure that your config clause 034 **MEM GROUP** is set to `DISABLE`.*
+
+The problem is; your 991/A does not allow for *any* modification or change for this memory (due to regulatory requirements), and that includes the **Mode** too. Usually, the FT8 mode is done in `DATA-USB` mode and after tuning to this memory, the radio refuses to change the mode to `DATA-USB`.
 
 And in `USB` mode the radio enters TX mode but does not transmit - no signal is outputted. Why so?
 
