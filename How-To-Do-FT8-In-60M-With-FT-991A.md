@@ -6,7 +6,7 @@ Other posters suggests the unrestricted TX mod in HF band (argh), but *that's no
 Your 991/A can **surely** do FT8 in 60 meters - But that requires some configuration-fu.
 
 ## Why can't I do FT8 in 60M out-of-the-box?
-The 60 meter band is channelized, and your 991/A comes with preprogrammed memories for this band; the `5MHz01` to `5MHz110` memories.
+The 60 meter band is channelized, and your 991/A comes with preprogrammed memories for this band; the `5MHz01` to `5MHz10` memories.
 
 The FT8-suitable channel is the `5MHz03` memory.
 
