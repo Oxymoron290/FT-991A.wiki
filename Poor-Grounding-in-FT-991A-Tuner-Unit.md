@@ -4,7 +4,7 @@ After using your Internal Tuner to tune in 7 MHz and lower bands (also happening
 
 This happens because the FT-991/A (and potentially the non-A models) has a grounding issue in the Tuner Unit.
 
-I have seen [floating over the internet](https://www.facebook.com/groups/495677860608296?view=permalink&id=1603773019798769&refid=18&_ft_=qid.6824873400990788261%3Amf_story_key.1603773019798769%3Agroup_id.495677860608296%3Atop_level_post_id.1603773019798769%3Atl_objid.1603773019798769%3Acontent_owner_id_new.785333742%3Asrc.22%3Aphoto_attachments_list.[10157661256203743%2C10157661256683743%2C10157661256813743%2C10157661260323743%2C10157661262113743]%3Astory_location.6%3Astory_attachment_style.album%3Afilter.GroupStoriesByActivityEntQuery&__tn__=*W-R) a few articles mentioning this issue - this is because the solder contact points at the bottom of the tuner unit are bathed with varnish/lacquer/solder mask.
+I have seen [floating over the internet](https://www.facebook.com/groups/495677860608296?view=permalink&id=1603773019798769&refid=18&_ft_=qid.6824873400990788261%3Amf_story_key.1603773019798769%3Agroup_id.495677860608296%3Atop_level_post_id.1603773019798769%3Atl_objid.1603773019798769%3Acontent_owner_id_new.785333742%3Asrc.22%3Aphoto_attachments_list.[10157661256203743%2C10157661256683743%2C10157661256813743%2C10157661260323743%2C10157661262113743]%3Astory_location.6%3Astory_attachment_style.album%3Afilter.GroupStoriesByActivityEntQuery&__tn__=*W-R) a few articles mentioning this issue - this is because the ground solder contact points at the bottom of the tuner unit are bathed with varnish/lacquer.
 
 Initially I was skeptical of it - this looked like something too stupid and hey, mine is a 2018 FT-991A! - until I the day I needed to do a test in 7.290, a tad higher in 40m band and with higher VSWR and used the radio tuner. As soon I hit the PTT the `HI SWR` started flashing - and I went to investigate.
 
@@ -49,7 +49,7 @@ After removing, check the flip side:
 
 *FT-991A Tuner Unit - Bottom side. Arrow points the ground connections to the chassis*
 
-Do the continuity tests on *all four* ground connections. If yours has no solder mask in any of them, reassemble your equipment. Otherwise... Keep reading.
+Do the continuity tests on *all four* ground connections. If yours has no varnish/lacquer in any of them, reassemble your equipment. Otherwise... Keep reading.
 
 This lacquer is *hard* to remove - I did not have isopropyl alcohol, don't know if is it effective to dilute it - So I removed it using a sharp and delicate knife, and gently removing the lacquer from the contacts, on all four contact points.
 
@@ -83,7 +83,7 @@ Far from optimal.
 
 To my absolute surprise and astonishment, the brand new FT-DX101D / FT-DX101MP are **also affected** by this same issue - How can it be possible an $3k radio ship with such overlook!
 
-Yvo Muniz from [Alpha Telecom](https://www.youtube.com/user/PY2YVO/videos?view=0&sort=dd&flow=grid) was [repairing an FT-DX101D that had an PCB holed out due to electrical discharge](https://www.youtube.com/watch?v=YJQVgJkTf-w). In 101D, it happens that the RF connectors goes out in the Tuner Unit board. So in order to repair the board he went to examine against the existence of solder mask / varnish in solder pads.
+Yvo Muniz from [Alpha Telecom](https://www.youtube.com/user/PY2YVO/videos?view=0&sort=dd&flow=grid) was [repairing an FT-DX101D that had an PCB holed out due to electrical discharge](https://www.youtube.com/watch?v=YJQVgJkTf-w). In 101D, it happens that the RF connectors goes out in the Tuner Unit board. So in order to repair the board he went to examine against the existence of varnish/lacquer in ground pads.
 
 Well - it was true. See the pictures for yourself.
 
