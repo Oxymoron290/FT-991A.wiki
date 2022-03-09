@@ -9,11 +9,11 @@ Think of ALC as a regulator. It is a circuit that automatically ducks a strong s
 Its actuation and thresholds are defined on the factory alignment. 
 
 ## What is the ALC's importance?
-ALC is _very_ important - especially in SSB (USB, LSB) modes; voice or data. It is intended to keep the input signal gain within a safe envelope, avoiding overdrive, distortion, signal clipping or even damage to your equipment's transmit stage - as well keeping the PA non-linearities under reins.
+ALC is _very_ important - especially in SSB (USB, LSB) modes; voice or data. It is intended to keep the input signal gain within a safe envelope, avoiding overdrive, distortion, signal clipping or even damage to your equipment's transmit stage - as well keeping the transmitter's final amplification stage nonlinearities that [distorts your signal](https://www.youtube.com/watch?v=m-2H8ddSwTI) under reins.
 
 Other than protecting your radio, the ALC meter will provide you a visual cue on how you are driving your equipment so you can adjust your gain settings to an optimal range, given the mode that you are operating.
 
-Some equipment takes advantage of the ALC control over the final gain stage and mixes the SWR signal with the ALC signal, basically injecting the SWR information into the ALC circuit, and causing the radio to fold-back the transmission power in order to avoid damage to your equipment.
+Some equipment takes advantage of the ALC control over the final gain stage and mixes the SWR signal with the ALC signal, basically injecting the SWR information into the ALC circuit, and causing the radio to fold-back the transmission power in order to avoid damage to your equipment. This is sometimes referred as "Reverse ALC" (RALC).
 
 ## How do I interpret my ALC meter?
 The ALC indication is **only measured during transmission**. Select your radio [meter](https://github.com/rfrht/FT991A-PAT/wiki/appendix-ft-991-a-menu-settings#meter) control/button/menu/knob to `ALC`.
