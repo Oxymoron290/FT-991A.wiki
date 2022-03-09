@@ -9,7 +9,7 @@ Think of ALC as a regulator. It is a circuit that automatically ducks a strong s
 Its actuation and thresholds are defined on the factory alignment. 
 
 ## What is the ALC's importance?
-ALC is _very_ important - especially in SSB (USB, LSB) modes; voice or data. It is intended to keep the input signal gain within a safe envelope, avoiding overdrive, distortion, signal clipping or even damage to your equipment's transmit stage - as well keeping the transmitter's final amplification stage nonlinearities that [distorts your signal](https://www.youtube.com/watch?v=m-2H8ddSwTI) under reins.
+ALC is _very_ important - especially in SSB (USB, LSB) modes; voice or data. It is intended to keep the input signal gain within a safe envelope, avoiding overdrive, distortion, signal clipping or even damage to your equipment's transmit stage - as well keeping the transmitter's final amplification stage nonlinearities that [distorts your signal](https://www.youtube.com/watch?v=m-2H8ddSwTI), wastes power and generates splatter under reins.
 
 Other than protecting your radio, the ALC meter will provide you a visual cue on how you are driving your equipment so you can adjust your gain settings to an optimal range, given the mode that you are operating.
 
