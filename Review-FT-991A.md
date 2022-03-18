@@ -134,7 +134,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 | VHF/UHF                          | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
 | VHF max power output (W)         | 50 | 🔘 | 🔘 | 🔘 | 50 | 50 |
 | UHF max power output (W)         | 50 | 🔘 | 🔘 | 🔘 | 35 | 20 |
-| # of independent CAT interfaces  | 2  | 1  | 2 | 1  | 1 | 1  |
+| # of independent CAT interfaces  | 2  | 1  | 2 | 1  | 1  | 2  |
 | CAT command set                  | Yaesu Advanced | Yaesu Advanced | Yaesu Advanced | Icom CI-V | Icom CI-V | Yaesu Basic |
 | Touch Display                    | Membrane | ❌ | Membrane | Membrane | Membrane | ❌ |
 | Backlit buttons                  | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
