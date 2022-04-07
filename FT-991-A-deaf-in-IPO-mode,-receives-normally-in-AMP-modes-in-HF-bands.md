@@ -34,7 +34,7 @@ If you are in a rush, buy these [$10 USB soldering irons](https://www.amazon.com
 
 If you want to do stuff in style, I would suggest to treat yourself an nice [TS100 soldering iron](https://hackaday.com/2017/07/24/review-ts100-soldering-iron/).
 
-If if you never did SMD soldering **it's all about the soldering iron** - either will surely enable you to perform this repair in less than 5 minutes - without burning or melting everything else around. And never leave your 991A nearby any transmitting HF station again.
+If if you never did SMD soldering **it's all about the soldering iron** - It will surely enable you to perform this repair in less than 5 minutes - without burning or melting everything else around. *And never leave your 991A nearby any transmitting HF station again*.
 
 # Fallacies, Radio Butchering & Absurds
 Some websites and Youtube videos suggests (to my horror) replacing the 0805-sized 100 mW resistor by a common / stock through-hole resistor to overcome this issue. **MY EYES, OH MY EYES** `/o\` Yes, sure it will resolve - if you solder a jumper wire over the failed resistor the radio will receive again too!
