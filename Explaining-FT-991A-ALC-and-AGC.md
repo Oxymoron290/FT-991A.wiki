@@ -4,14 +4,14 @@ The ALC and AGC concepts were something that took me some time to understand pro
 ## What is ALC?
 ALC means **Automatic Level Control**. The ALC actuates during transmission only.
 
-Think of ALC as a regulator. It is a circuit that automatically ducks a strong signal, by reducing the input signal gain/amplification (ALC attack) - and keeping the signal output within a safe maximum threshold . And when this strong signals ceases, the ALC slowly increases the input amplification (ALC release) to allow the output of this weaker signal . Usually, ALC is quick to attack, and slow to release. You can notice this behavior in your equipment meter - if you yell "PA!" at the mic while transmitting, you will see the ALC needle/meter jump quickly and fall slowly. Check this [Maxim's application note](https://pdfserv.maximintegrated.com/en/an/AN3673.pdf) for more details.
+Think of ALC as a regulator. It is a circuit that automatically ducks a strong signal, by reducing the input signal gain/amplification (ALC attack) - and keeping the signal output within a safe maximum threshold . And when this strong signal ceases, the ALC slowly increases the input amplification (ALC release) to allow the output of this weaker signal . Usually, ALC is quick to attack, and slow to release. You can notice this behavior in your equipment meter - if you yell "PA!" at the mic while transmitting, you will see the ALC needle/meter jump quickly and fall slowly. Check this [Maxim's application note](https://pdfserv.maximintegrated.com/en/an/AN3673.pdf) for more details.
 
 Its actuation and thresholds are defined on the factory alignment. 
 
 ## What is the ALC's importance?
 ALC is _very_ important - especially in SSB (USB, LSB) modes; voice or data. It is intended to keep the input signal gain within a safe envelope, avoiding overdrive, distortion, signal clipping or even damage to your equipment's transmit stage - as well keeping the transmitter's final amplification stage nonlinearities that [distorts your signal](https://www.youtube.com/watch?v=m-2H8ddSwTI), wastes power and generates splatter under reins.
 
-Other than protecting your radio, the ALC meter will provide you a visual cue on how you are driving your equipment so you can adjust your gain settings to an optimal range, given the mode that you are operating.
+Other than protecting your radio and ensuring a clear signal, the ALC meter will provide you a visual cue on how you are driving your equipment so you can adjust your gain settings to an optimal range, given the mode that you are operating.
 
 Some equipment takes advantage of the ALC control over the final gain stage and mixes the SWR signal with the ALC signal, basically injecting the SWR information into the ALC circuit, and causing the radio to fold-back the transmission power in order to avoid damage to your equipment. This is sometimes referred as "Reverse ALC" (RALC).
 
