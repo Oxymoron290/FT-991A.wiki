@@ -26,7 +26,7 @@ Thin Film resistors are high precision parts and also sports lower parasitic ind
 Buy here: [1712-CPF-A-0805B150RECT-ND](https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CPF-A-0805B150RE/5583865)
 
 ### But... I can't solder SMD!
-And how do you expect to remove the failed resistor?
+And how do you expect to remove the failed resistor? SMD component *removal* is at least 3 dB more complex than soldering a new one.
 
 **You can actually fix it**, with the correct part: It's all about the soldering iron! I promise!
 
