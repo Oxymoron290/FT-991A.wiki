@@ -23,7 +23,7 @@ The bold items exceeds the original part specifications.
 
 Thin Film resistors are high precision parts and also sports lower parasitic inductance and capacitance - both highly desirable characteristics in RF circuits.
 
-Buy here: https://www.digikey.com/product-detail/en/te-connectivity-passive-product/CPF-A-0805B150RE/1712-CPF-A-0805B150RECT-ND/5969933 
+Buy here: [1712-CPF-A-0805B150RECT-ND](https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CPF-A-0805B150RE/5583865)
 
 ### But... I can't solder SMD!
 And how do you expect to remove the failed resistor?
