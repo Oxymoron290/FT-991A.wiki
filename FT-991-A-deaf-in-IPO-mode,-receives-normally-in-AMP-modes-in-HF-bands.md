@@ -32,7 +32,7 @@ And how do you expect to remove the failed resistor?
 
 If you are in a rush, buy these [$10 USB soldering irons](https://www.amazon.com/dp/B07ZYXYX1F/) at Amazon. It has the needed thin tip to replace and solder the new tiny resistor. Hook it to your computer's USB port or power bank and do the rework. **Pro-Tip**. Disconnect the radio from everything, leave it floating. Some of these USB soldering irons have +5V at the tip - and if the radio is grounded, it can cause a short - and we won't want it.
 
-If you want to do stuff in style, I would suggest to treat yourself an nice [TS100 soldering iron](https://hackaday.com/2017/07/24/review-ts100-soldering-iron/).
+If you want to do stuff in style, I would suggest to treat yourself an nice [Pine64 Pinecil](https://www.pine64.org/pinecil/) or a [TS100 soldering iron](https://hackaday.com/2017/07/24/review-ts100-soldering-iron/).
 
 If if you never did SMD soldering **it's all about the soldering iron** - It will surely enable you to perform this repair in less than 5 minutes - without burning or melting everything else around. *And never leave your 991A nearby any transmitting HF station again*.
 
