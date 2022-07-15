@@ -105,12 +105,12 @@ start C:\Ham\GPredict\hamlib\bin\rigctld.exe -v -r \\.\com4 -m 1035 -s 38400 -t 
 
 ![27-rigctl-cmd](https://user-images.githubusercontent.com/3044503/103183159-74adc300-488f-11eb-8b91-7dac957bd95b.png)
 
-28. Save this notepad file as `c:\ham\gpredict\hamlib\gpredict.cmd`
+28. Save this notepad file as `c:\ham\gpredict\gpredict.cmd`
 
 ![28-save-gpredict](https://user-images.githubusercontent.com/3044503/103183176-868f6600-488f-11eb-8e99-d90bf49e929a.png)
 
 ## Action Time
-29. Go to the `c:\ham\gpredict\hamlib\` folder and **double-click** the `gpredict.cmd` file
+29. Go to the `c:\ham\gpredict\` folder and **double-click** the `gpredict.cmd` file
 
 ![29-run-gpredict](https://user-images.githubusercontent.com/3044503/103183178-8727fc80-488f-11eb-9afb-42aa856eadb4.png)
 
