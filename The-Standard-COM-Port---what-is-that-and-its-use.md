@@ -18,7 +18,7 @@ However, you will also find the DTR and RTS pins wired to the Standard port.
 
 So, finally, the Standard Port is meant to PTT or RTTY Shift control.
 
-As far I have tested, I can't command a PTT event using DTR or RTS pins in Enhanced port - these must be done at the Standard port, with a gotcha: In FT-991/A, the menu "071 - Data PTT Select" using the desired pin that you want to want to act as a PTT: the DTR or RTS.
+As far I have tested, I can't command a PTT event using DTR or RTS pins in Enhanced port - these must be done at the Standard port, with a gotcha: In FT-991/A, the menu `071 - Data PTT Select` using the desired pin that you want to want to act as a PTT: the DTR or RTS.
 
 If you want to use this pin to control the PTT event in other modes, the same must be done in other modes in menu 047 for AM, 076 for FM, 098 for RTTY and 110 for SSB.
 
