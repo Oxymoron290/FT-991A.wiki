@@ -6,4 +6,4 @@ However, I stumbled upon an issue where my HT was sending the APRS messages to t
 
 After lots of troubleshooting, I found the culprit to be the audio lag in my computer. The PTT was dropping too early - enough to cut off some data that was being still transmitted, thus corrupting the packet - and hindering the decode of the packet.
 
-I found no Direwolf configuration for an extra PTT hold time to cope with the audio delay - but was able to work around this reasonably well by using the VOX. Set the config `142 VOX SELECT` to `DATA`, trim down the config `147 DATA VOX DELAY` to `30msec` and enable the VOX mode. So while there's audio being generated, the VOX will hold the PTT on, dropping the TX only after the sound actually ceases.
+I found no Direwolf configuration for an extra PTT hold time to cope with the audio delay - but was able to work around this reasonably well by using the VOX. Set the config `142 VOX SELECT` to `DATA`, trim down the config `147 DATA VOX DELAY` to `30msec` and enable the VOX mode. So while there's audio being generated, the VOX will hold the PTT on, dropping the TX shortly after the sound actually ceases.
